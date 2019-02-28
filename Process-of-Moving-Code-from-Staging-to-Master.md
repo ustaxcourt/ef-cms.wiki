@@ -14,3 +14,4 @@
 * There is a README badge for static code analysis
 * There is a dynamic vulnerability report, with documentation for exceptions
 * A "beta" label (or equivalent) is prominently featured on the site
+* There is a vulnerability disclosure policy advertised publicly
