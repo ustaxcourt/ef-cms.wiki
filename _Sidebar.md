@@ -1,1 +1,1 @@
-[[AWS environments]]
+[[AWS environment configuration]]
