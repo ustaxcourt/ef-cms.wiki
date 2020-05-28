@@ -9,7 +9,7 @@ Infrastructure that is used by EF-CMS is defined within the repository. The US T
 | [`staging`](https://ui-stg.ef-cms.ustaxcourt.gov/) | Used by engineering to accept changes from the vendor team. 
 | [`test`](https://ui-test.ef-cms.ustaxcourt.gov/) | Used by Court employees for user acceptance testing, training, and demos. 
 | [`master`](https://ui-prod.ef-cms.ustaxcourt.gov/) | Production environment, as of May 28, 2020 is unused (in pre-production phases). 
-| [`migration`](https://ui-mig.ef-cms.ustaxcourt.gov/) | Used by engineering to assist in developing [data migration scripts](../Migrating-and-validating-legacy-data).
+| [`migration`](https://ui-mig.ef-cms.ustaxcourt.gov/) | Used by engineering to assist in developing [data migration scripts](Migrating-and-validating-legacy-data).
 | [`irs`](https://ui-irs.ef-cms.ustaxcourt.gov/) | Used by engineers at IRS to assist in developing integration software with EF-CMS.
 
 ### How changes propagate between environments 
