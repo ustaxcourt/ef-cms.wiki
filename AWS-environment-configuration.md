@@ -2,13 +2,25 @@
 
 Infrastructure that is used by EF-CMS is defined within the repository. The US Tax Court runs multiple copies of this application to provide staging, test, and production versions, and also maintains accounts to separate these environments. This document describes the decisions and processes describing the wider picture, outside of the instance of the application. 
 
+## Existing environments
+
+| Environment | Notes |
+|-------------|-------|
+| [`staging`](https://ui-stg.ef-cms.ustaxcourt.gov/) | Used by engineering to accept changes from the vendor team. 
+| [`test`](https://ui-test.ef-cms.ustaxcourt.gov/) | Used by Court employees for user acceptance testing, training, and demos. 
+| [`master`](https://ui-prod.ef-cms.ustaxcourt.gov/) | Production environment, as of May 28, 2020 is unused (in pre-production phases). 
+| [`migration`](https://ui-mig.ef-cms.ustaxcourt.gov/) | Used by engineering to assist in developing [data migration scripts](../Migrating-and-validating-legacy-data).
+| [`irs`](https://ui-irs.ef-cms.ustaxcourt.gov/) | Used by engineers at IRS to assist in developing integration software with EF-CMS.
+
+## Provisioning environments
+
 At a high level, to provision an environment of EF-CMS, you’ll need the following: 
 
 1. An AWS account
 2. Pre-deployment infrastructure in AWS
 3. A CircleCI account configured with appropriate access keys 
 
-## 1. AWS accounts
+### 1. AWS accounts
 
 AWS accounts are used to create hard permissions boundaries. Since the application’s infrastructure is provisioned automatically, these boundaries ensure that deployment scripts do not modify resources outside their environment. 
 
@@ -22,7 +34,7 @@ There may be need for one or more US Tax Court-owned development environments, w
 
 The configuration for these accounts is defined [where?].
 
-## 2. Pre-deployment infrastructure
+### 2. Pre-deployment infrastructure
 
 There are two infrastructure pieces which enable the automated deployment of the remaining infrastructure: 
 
@@ -31,6 +43,6 @@ There are two infrastructure pieces which enable the automated deployment of the
 
 The configuration for these resources is defined in [iam/terraform/account-specific/main](../tree/staging/iam/terraform/account-specific/main), and is a work in progress. [TODO]
 
-## 3. CircleCI configuration
+### 3. CircleCI configuration
 
 [TODO]
