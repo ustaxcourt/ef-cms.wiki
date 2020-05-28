@@ -12,6 +12,16 @@ Infrastructure that is used by EF-CMS is defined within the repository. The US T
 | [`migration`](https://ui-mig.ef-cms.ustaxcourt.gov/) | Used by engineering to assist in developing [data migration scripts](../Migrating-and-validating-legacy-data).
 | [`irs`](https://ui-irs.ef-cms.ustaxcourt.gov/) | Used by engineers at IRS to assist in developing integration software with EF-CMS.
 
+### How changes propagate between environments 
+
+```
+(all changes)
+      ↓
+   staging → test → master
+                       ↳ migration
+                       ↳ irs
+```
+
 ## Provisioning environments
 
 At a high level, to provision an environment of EF-CMS, you’ll need the following: 
