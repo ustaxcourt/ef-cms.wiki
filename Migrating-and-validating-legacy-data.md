@@ -40,7 +40,7 @@ The US Tax Court anticipates a blackout window in which new case filings will no
 Any issues related to data migration should be reported as ["issues"](https://github.com/ustaxcourt/ef-cms-migration/issues) on the ef-cms-migration repo. 
 
 
-# Issue Prioritization Rubric
+### Issue Prioritization Rubric
 Recommend issues be tagged with the following priority to help categorize and prioritize data migration issues
 |   Priority | Criteria |
 |------------|----------|
