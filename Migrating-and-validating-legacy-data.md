@@ -18,7 +18,7 @@ Due to the volume of legacy data and the feature difference between applications
 2. She will then expand to a small group of her staff — the people who do case management on behalf of the US Tax Court (Petitions/Calendar clerks, Docket clerks, Admissions clerks, Records clerks, Trial clerks, etc).
 3. This group will expand as closed case data availability warrants, with a focus on choosing random staff members due to the varied nature of their required data and usage patterns. She will expand out to others (e.g., Chambers Administrators, ADCs, law clerks, etc.) in the organization as appropriate.
 
-Throughout the process, Jessica will coordinate documenting any issues uncovered, however the data migration team desires. The team will be looking for:
+Throughout the process, Jessica will coordinate documenting any issues uncovered, as documented below. The team will be looking for:
 
 - What data doesn’t match between EF-CMS and their previous system?
 - What data is missing from EF-CMS that they would need to accomplish their work?
@@ -35,12 +35,12 @@ The US Tax Court anticipates a blackout window in which new case filings will no
 | **Unknown** | How long will the blackout window be? |
 | **Concern** | Trial sessions require filing of information with the Court in the window 21-30 days before the session. A system blackout during this time period would require planning or rescheduling.  |
 
-## Issue Reporting
+## Issue reporting
 
 Any issues related to data migration should be reported as ["issues"](https://github.com/ustaxcourt/ef-cms-migration/issues) on the ef-cms-migration repo. 
 
 
-### Issue Prioritization Rubric
+### Issue prioritization rubric
 Recommend issues be tagged with the following priority to help categorize and prioritize data migration issues
 |   Priority | Criteria |
 |------------|----------|
