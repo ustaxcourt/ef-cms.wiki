@@ -34,3 +34,15 @@ The US Tax Court anticipates a blackout window in which new case filings will no
 | **Assumption** | If the data is correct for closed cases, it will be correct for open cases. |
 | **Unknown** | How long will the blackout window be? |
 | **Concern** | Trial sessions require filing of information with the Court in the window 21-30 days before the session. A system blackout during this time period would require planning or rescheduling.  |
+
+## Prioritization Rubric
+Proposing the following for categorizing data migration issues
+|   Priority | Criteria |
+|------------|----------|
+| A | blocks case migration|
+| B | Issues preventing OPEN cases migrating accurately|
+| C | Issues preventing CLOSED cases migrating accurately|
+| D | Issues related to Dawson functionality |
+
+Where 'D' would be reassigned to Dawson's backlog
+
