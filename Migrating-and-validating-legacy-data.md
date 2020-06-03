@@ -35,11 +35,16 @@ The US Tax Court anticipates a blackout window in which new case filings will no
 | **Unknown** | How long will the blackout window be? |
 | **Concern** | Trial sessions require filing of information with the Court in the window 21-30 days before the session. A system blackout during this time period would require planning or rescheduling.  |
 
-## Prioritization Rubric
-Proposing the following for categorizing data migration issues
+## Issue Reporting
+
+Any issues related to data migration should be reported as ["issues"](https://github.com/ustaxcourt/ef-cms-migration/issues) on the ef-cms-migration repo. 
+
+
+# Issue Prioritization Rubric
+Recommend issues be tagged with the following priority to help categorize and prioritize data migration issues
 |   Priority | Criteria |
 |------------|----------|
-| A | blocks case migration|
+| A | Issues that either block case migration or cause unwanted data loss|
 | B | Issues preventing OPEN cases migrating accurately|
 | C | Issues preventing CLOSED cases migrating accurately|
 | D | Issues related to Dawson functionality |
