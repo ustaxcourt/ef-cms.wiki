@@ -56,3 +56,7 @@ The configuration for these resources is defined in [iam/terraform/account-speci
 ### 3. CircleCI configuration
 
 [TODO]
+
+| Variable | Value |
+|----------|-------|
+| `EFCMS_DOMAIN` | `ef-cms.ustaxcourt.gov` |
