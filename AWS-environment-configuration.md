@@ -18,8 +18,7 @@ Infrastructure that is used by EF-CMS is defined within the repository. The US T
 (all changes)
       ↓
    staging → test → master
-                       ↳ migration
-                       ↳ irs
+      ↳ migration     ↳ irs
 ```
 
 ## Provisioning environments
