@@ -21,15 +21,11 @@ Infrastructure that is used by EF-CMS is defined within the repository. The US T
       ↳ migration
 ```
 
-## Provisioning environments
+## The Court’s environments
 
-At a high level, to provision an environment of EF-CMS, you’ll need the following: 
+See the [general environment setup, release, and teardown documentation in EF-CMS documentation](https://github.com/ustaxcourt/ef-cms/blob/staging/docs/README.md). This is supplemental information for the Court’s environments specifically. 
 
-1. An AWS account
-2. Pre-deployment infrastructure in AWS
-3. A CircleCI account configured with appropriate access keys 
-
-### 1. AWS accounts
+### AWS accounts
 
 AWS accounts are used to create hard permissions boundaries. Since the application’s infrastructure is provisioned automatically, these boundaries ensure that deployment scripts do not modify resources outside their environment. 
 
@@ -42,20 +38,3 @@ As decided on May 13, 2020, there will be two AWS accounts used in the near-futu
 There may be need for one or more US Tax Court-owned development environments, which may warrant a third account or more in the future. 
 
 The configuration for these accounts is defined [where?].
-
-### 2. Pre-deployment infrastructure
-
-There are two infrastructure pieces which enable the automated deployment of the remaining infrastructure: 
-
-1. The [IAM](https://aws.amazon.com/iam/) account and its related permissions used to run deployment scripts.
-2. The [S3](https://aws.amazon.com/s3/) bucket and [DynamoDB](https://aws.amazon.com/dynamodb/) database used to [store and lock state used by Terraform](https://www.terraform.io/docs/backends/types/s3.html).
-
-The configuration for these resources is defined in [iam/terraform/account-specific/main](../tree/staging/iam/terraform/account-specific/main), and is a work in progress. [TODO]
-
-### 3. CircleCI configuration
-
-[TODO]
-
-| Variable | Value |
-|----------|-------|
-| `EFCMS_DOMAIN` | `ef-cms.ustaxcourt.gov` |
