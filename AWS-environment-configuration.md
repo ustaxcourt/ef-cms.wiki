@@ -4,13 +4,13 @@ Infrastructure that is used by EF-CMS is defined within the repository. The US T
 
 ## Existing environments
 
-| Environment | Notes |
-|-------------|-------|
-| [`staging`](https://ui-stg.ef-cms.ustaxcourt.gov/) | Used by engineering to accept changes from the vendor team. 
-| [`test`](https://ui-test.ef-cms.ustaxcourt.gov/) | Used by Court employees for user acceptance testing, training, and demos. 
-| [`master`](https://ui-prod.ef-cms.ustaxcourt.gov/) | Production environment, as of May 28, 2020 is unused (in pre-production phases). 
-| [`migration`](https://ui-mig.ef-cms.ustaxcourt.gov/) | Used by engineering to assist in developing [data migration scripts](Migrating-and-validating-legacy-data).
-| [`irs`](https://ui-irs.ef-cms.ustaxcourt.gov/) | Used by engineers at IRS to assist in developing integration software with EF-CMS.
+| Environment | Branch | Notes |
+|-------------|--------|-------|
+| [`stg`](https://ui-stg.ef-cms.ustaxcourt.gov/) | [`staging`](https://github.com/ustaxcourt/ef-cms/tree/staging) | Used by engineering to accept changes from the vendor team. 
+| [`test`](https://ui-test.ef-cms.ustaxcourt.gov/) | [`test`](https://github.com/ustaxcourt/ef-cms/tree/test) | Used by Court employees for user acceptance testing, training, and demos. 
+| [`prod`](https://ui-prod.ef-cms.ustaxcourt.gov/) | [`master`](https://github.com/ustaxcourt/ef-cms/tree/master) | Production environment, as of May 28, 2020 is unused (in pre-production phases). 
+| [`mig`](https://ui-mig.ef-cms.ustaxcourt.gov/) | [`migration`](https://github.com/ustaxcourt/ef-cms/tree/migration) | Used by engineering to assist in developing [data migration scripts](Migrating-and-validating-legacy-data).
+| [`irs`](https://ui-irs.ef-cms.ustaxcourt.gov/) | [`irs`]() | Used by engineers at IRS to assist in developing integration software with EF-CMS.
 
 ### How changes propagate between environments 
 
