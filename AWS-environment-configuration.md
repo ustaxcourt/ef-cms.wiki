@@ -36,5 +36,3 @@ As decided on May 13, 2020, there will be two AWS accounts used in the near-futu
 2. **Pre-production.** This account contains any instances of EF-CMS used for pre-production purposes, including environments used for staging, testing, and training.
 
 There may be need for one or more US Tax Court-owned development environments, which may warrant a third account or more in the future. 
-
-The configuration for these accounts is defined [where?].
