@@ -29,10 +29,50 @@ See the [general environment setup, release, and teardown documentation in EF-CM
 
 AWS accounts are used to create hard permissions boundaries. Since the application’s infrastructure is provisioned automatically, these boundaries ensure that deployment scripts do not modify resources outside their environment. 
 
-As decided on May 13, 2020, there will be two AWS accounts used in the near-future: 
+There are two AWS accounts used by the Court: 
 
 1. **Production.** This account contains the instance of EF-CMS which is used in production, including any supporting environments needed to support rolling back a deployment. 
 
-2. **Pre-production.** This account contains any instances of EF-CMS used for pre-production purposes, including environments used for staging, testing, and training.
+2. **Staging.** This account contains any instances of EF-CMS used for pre-production purposes, including environments used for staging, testing, and training.
 
 There may be need for one or more US Tax Court-owned development environments, which may warrant a third account or more in the future. 
+
+![Graph showing the relationship between AWS accounts, hosted zones, and environments as described by the source code below.](https://user-images.githubusercontent.com/14930/89559410-a096b200-d7e3-11ea-8fdb-5e81a5296b81.png)
+
+<details>
+<summary>Source for diagram</summary><br>
+
+This diagram was created with [Graphviz](https://graphviz.org/), and the source is below for future edits. Use an online editor, such as [Edotor](https://edotor.net/), and download the resulting graph PNG to update the image. Don’t forget to copy-paste the source back into this page for next time an edit is needed!
+
+```dot
+digraph {
+    rankdir="LR"
+
+    node [shape="house" margin=0 style=filled fillcolor="#d9e8f6"]
+    account_prod [label="AWS Account\n(production)"]
+    account_stg [label="AWS Account\n(staging)"]
+
+    node [shape="box" margin=0.1 style=filled fillcolor="#f2e4d4"]
+    zone_prod [label="Hosted Zone\n(Account-Specific Terraform)\ndawson.ustaxcourt.gov"]
+    zone_stg [label="Hosted Zone\n(Account-Specific Terraform)\nef-cms.ustaxcourt.gov"]
+
+    node [shape="oval" margin=0.1 style=filled fillcolor="#f0f0f0"]
+    env_prod [label="Production Environment\n(Environment-Specific Terraform)\ndawson.ustaxcourt.gov"]
+    env_stg [label="Staging Environment\n(Environment-Specific Terraform)\nstg.ef-cms.ustaxcourt.gov"]
+    env_test [label="Test Environment\n(Environment-Specific Terraform)\ntest.ef-cms.ustaxcourt.gov"]
+    env_mig [label="Migration Environment\n(Environment-Specific Terraform)\nmig.ef-cms.ustaxcourt.gov"]
+    env_irs [label="IRS Environment\n(Environment-Specific Terraform)\nirs.ef-cms.ustaxcourt.gov"]
+
+    account_prod -> zone_prod  -> {
+        env_prod
+    }
+
+    account_stg -> zone_stg -> {
+        env_stg
+        env_test
+        env_mig
+        env_irs
+    }
+}
+```
+</details>
