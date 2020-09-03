@@ -11,6 +11,7 @@ Infrastructure that is used by EF-CMS is defined within the repository. The US T
 | [`prod`](https://dawson.ustaxcourt.gov/) | [`prod`](https://github.com/ustaxcourt/ef-cms/tree/prod) | Production environment, as of May 28, 2020 is unused (in pre-production phases). 
 | [`mig`](https://mig.ef-cms.ustaxcourt.gov/) | [`migration`](https://github.com/ustaxcourt/ef-cms/tree/migration) | Used by engineering to assist in developing [data migration scripts](Migrating-and-validating-legacy-data).
 | [`irs`](https://irs.ef-cms.ustaxcourt.gov/) | [`irs`](https://github.com/ustaxcourt/ef-cms/tree/irs) | Used by engineers at IRS to assist in developing integration software with EF-CMS. Does not receive updates at this time.
+| [`dev`](https://dev.ef-cms.ustaxcourt.gov/) | [`develop`](https://github.com/ustaxcourt/ef-cms/tree/develop) | Used by engineers at the Court to test in-progress tasks.
 
 ### How changes propagate between environments 
 
