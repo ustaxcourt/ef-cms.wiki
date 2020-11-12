@@ -34,7 +34,35 @@ There are two AWS accounts used by the Court:
 
 1. **Production.** This account contains the instance of EF-CMS which is used in production, including any supporting environments needed to support rolling back a deployment. 
 
+    To run the account-level deployment step with correct input variables, run:
+
+    ```bash
+    (cd iam/terraform/account-specific/main && \
+      ZONE_NAME='dawson.ustaxcourt.gov' \
+      ES_LOGS_INSTANCE_COUNT=3 \
+      ES_LOGS_INSTANCE_TYPE='t2.medium.elasticsearch' \
+      ES_LOGS_EBS_VOLUME_SIZE_GB=35 \
+      COGNITO_SUFFIX='ustc-prod' \
+      LOG_GROUP_ENVIRONMENTS='["prod"]' \
+        ../bin/deploy-app.sh
+    )
+    ```
+
 2. **Staging.** This account contains any instances of EF-CMS used for pre-production purposes, including environments used for staging, testing, and training.
+
+    To run the account-level deployment step with correct input variables, run:
+
+    ```bash
+    (cd iam/terraform/account-specific/main && \
+      ZONE_NAME='ef-cms.ustaxcourt.gov' \
+      ES_LOGS_INSTANCE_COUNT=3 \
+      ES_LOGS_INSTANCE_TYPE='t2.medium.elasticsearch' \
+      ES_LOGS_EBS_VOLUME_SIZE_GB=35 \
+      COGNITO_SUFFIX='ustc-staging' \
+      LOG_GROUP_ENVIRONMENTS='["dev","stg","irs","mig","test"]' \
+      ../bin/deploy-app.sh
+    )
+    ```
 
 There may be need for one or more US Tax Court-owned development environments, which may warrant a third account or more in the future. 
 
