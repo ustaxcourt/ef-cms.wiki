@@ -25,6 +25,9 @@ Due to the high amount of code changes, we will be performing this deployment af
 - 22:30 - merged PR ✅
 - 22:45 - tests pass ✅
 - 22:48 - deploy fails; 👎    `error: expected the efcms-****-beta table to have been deleted from us-east-1 before running migration`
+
+    **NOTE:** I believe we have an improvement to this where if the table exists (and is empty) to not fail here and instead just use the empty DDB table.
+
 - 22:50 - deleted tables 
 - 23:00 - restart from failed
 - 23:05 - observed setup of migration worked! ✅ 😎 
