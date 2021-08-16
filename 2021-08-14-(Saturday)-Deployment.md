@@ -15,7 +15,7 @@ Due to the high amount of code changes, we will be performing this deployment af
 - 22:18 - ran `./clamav-docker-to-ecr.sh prod`
 - 22:24 - ran account specific
 
-    **NOTE:** had to add -upgrade flag to download the latest provider
+    **NOTE:** had to add `-upgrade` flag to download the latest provider
 
     **NOTE:** Using 8 nodes in prod for the Kibana cluster until make snapshots and are comfortable running without all of the logs to search upon.
 
