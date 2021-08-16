@@ -38,8 +38,8 @@ Due to the high amount of code changes, we will be performing this deployment af
 
     Comparison between ES Clusters (Beta was destination; Alpha was source)
 
-    Discrepancy with work items are due to the migration script to consolidate those records
-    Discrepancy with the docket entry, user, and user-case are due to activity after switch colors
+    Discrepancy with work items is due to the migration script to consolidate those records
+    Discrepancy with the docket entry, user, and user-case is due to activity after switch colors
 
     |       indexName       | countAlpha | countBeta | diff  |
     |------- |------- |------- |------- |
