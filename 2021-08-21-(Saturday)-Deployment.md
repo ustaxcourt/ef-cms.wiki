@@ -60,11 +60,9 @@ Terraform will perform the following actions:
     - `destination-table-version`: `alpha`
     - `source-table-version`: `beta`
 - 22:57 - Migration kicked off ✅
-- 23:16 - Created [draft PR](https://github.com/ustaxcourt/ef-cms/compare/2021-08-21-remove-old-migrations?expand=1) for removing migrations that have been run on every Court environment.
+- 23:16 - Created [a PR](https://github.com/ustaxcourt/ef-cms/pull/1600) for removing migrations that have been run on every Court environment.
 - 23:56 - migration finished; ✅ indexing begins 🕐  
-
-=== timeline === 
-01:00 - migration rolling along
+- 01:00 - migration rolling along
 
 ```
 ┌─────────┬───────────────────────┬────────────┬───────────┬─────────┐
