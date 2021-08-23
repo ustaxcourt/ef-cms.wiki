@@ -7,3 +7,4 @@ This wiki contains documentation which is specific to how the US Tax Court runs 
 In order to better document the actual process and history of releases, we are going to be creating a new page for each deployment. For now each will include a timeline of events from start to finish and include any observations or improvements. Each documented deployment will be shared with the entire team after each deployment via Slack once it's complete. 
 
 * [Saturday, August 14th, 2021](https://github.com/ustaxcourt/ef-cms/wiki/2021-08-14-(Saturday)-Deployment)
+* [Saturday, August 21st, 2021](https://github.com/ustaxcourt/ef-cms/wiki/2021-08-21-(Saturday)-Deployment)
