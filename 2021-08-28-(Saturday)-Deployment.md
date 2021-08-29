@@ -122,6 +122,12 @@ const getIsFeatureEnabled = (featureName, user, env) => {
 
 02:00 - created [a new branch](https://github.com/ustaxcourt/ef-cms/tree/enable-search-for-prod) to remove this hardcoded measure, and [merged it](https://github.com/ustaxcourt/ef-cms/pull/1620). 
 02:10 - created [a PR to prod](https://github.com/ustaxcourt/ef-cms/pull/1620) and merged it to kickoff the deployment inside of the deployment window. [CircleCI build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2687/workflows/6d5803cb-fa53-4747-b796-0ba32d21bf36)
+02:17 - created an additional test to test for environment = prod and user is not internal, and [merged it](https://github.com/ustaxcourt/ef-cms/pull/1622).
+02:20 - tests pass
+02:33 - deploy completed
+02:35 - switched colors
+02:36 - looks like search is working in prod now! 👍 conducting some more testing throughout the system before calling it a night.
 
+Search is working in prod!
+![search is live](https://media.giphy.com/media/26n6WywJyh39n1pBu/giphy-downsized.gif?cid=ecf05e47gp27v3ohinzsqn1zjgfvnyjdhz1uddhdre01xtmy&rid=giphy-downsized.gif&ct=g)
 
-02:17 - created an additional test to test for environment = prod and user is not internal, and m[erged it.](https://github.com/ustaxcourt/ef-cms/pull/1622).
