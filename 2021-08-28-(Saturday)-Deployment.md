@@ -129,5 +129,6 @@ const getIsFeatureEnabled = (featureName, user, env) => {
 02:36 - looks like search is working in prod now! 👍 conducting some more testing throughout the system before calling it a night.
 
 Search is working in prod!
+
 ![search is live](https://media.giphy.com/media/26n6WywJyh39n1pBu/giphy-downsized.gif?cid=ecf05e47gp27v3ohinzsqn1zjgfvnyjdhz1uddhdre01xtmy&rid=giphy-downsized.gif&ct=g)
 
