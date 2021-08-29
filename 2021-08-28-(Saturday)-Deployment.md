@@ -21,7 +21,6 @@ Until we can accomplish a more [seamless user experience for deployments](https:
 - https://github.com/flexion/ef-cms/issues/8682
 - https://github.com/flexion/ef-cms/issues/8682
 - https://github.com/flexion/ef-cms/issues/8545
-- https://github.com/flexion/ef-cms/issues/8545
 
 ## Timeline
 
@@ -102,3 +101,27 @@ Error: error initially creating DynamoDB Table (efcms-****-beta) replicas: error
 
 - 00:59 - deleted tables `efcms-prod-beta` east & west
 - 01:01 - rerun from failed [CircleCI build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2683/workflows/5689e261-c092-4834-9250-f39bf4635e03)
+- 01:15 - deploy completed successfully
+- 01:20 - initial testing looks good; switching colors
+- 01:25 - observed that search is still disabled despite https://github.com/flexion/ef-cms/issues/8544. It appears that it's hardcoded to not work in production:
+
+```
+const getIsFeatureEnabled = (featureName, user, env) => {
+  const features = {
+    advanced_document_search: (() => {
+      const isProduction = env === 'prod';
+      const isInternalUser = User.isInternalUser(user.role);
+
+      return !isProduction && isInternalUser;
+    })(),
+  };
+
+  return !!features[featureName];
+};
+```
+
+02:00 - created [a new branch](https://github.com/ustaxcourt/ef-cms/tree/enable-search-for-prod) to remove this hardcoded measure, and [merged it](https://github.com/ustaxcourt/ef-cms/pull/1620). 
+02:10 - created [a PR to prod](https://github.com/ustaxcourt/ef-cms/pull/1620) and merged it to kickoff the deployment inside of the deployment window. [CircleCI build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2687/workflows/6d5803cb-fa53-4747-b796-0ba32d21bf36)
+
+
+02:17 - created an additional test to test for environment = prod and user is not internal, and m[erged it.](https://github.com/ustaxcourt/ef-cms/pull/1622).
