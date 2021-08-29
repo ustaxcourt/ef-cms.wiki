@@ -85,55 +85,20 @@ Terraform will perform the following actions:
     }
 ```
 
-- 22:05 - made [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/1597)
-- 22:10 - Ensured that destination table is deleted (`efcms-prod-alpha`)
-- 22:12 - merged PR ✅; [CircleCI build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2655/workflows/b411370b-a3fc-403d-b0f1-d1e760eb2b41)
-- 22:14 - while tests were running, to ensure we had a clean slate and because I had not the previous time, I destroyed the migration infrastructure: `npm run destroy:migration -- ${ENV}`
-- 22:15 - observed a new requirement for `var.documents_bucket_name`, and used `dawson.ustaxcourt.gov-documents-prod-us-east-1`
-- 22:21 - completed the destruction of migration infrastructure `Destroy complete! Resources: 7 destroyed.`
-- 22:24 - tests pass ✅
-- 22:46 - observed setup of migration worked! ✅ 😎 
-    - `migrate`: `true`
-    - `destination-table-version`: `alpha`
-    - `source-table-version`: `beta`
-- 22:57 - Migration kicked off ✅
-- 23:16 - Created [a PR](https://github.com/ustaxcourt/ef-cms/pull/1600) for removing migrations that have been run on every Court environment.
-- 23:56 - migration finished; ✅ indexing begins 🕐  
-- 01:00 - migration rolling along
+- 00:31 - made [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/1619)
+- 00:32 - ran the `$ ./scripts/setup-order-search-flag.sh prod` script to inject the toggle value into the deploy table.
+- 00:32 - merged PR ✅; [CircleCI build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2683/workflows/1ef2bfa5-f384-41c9-b3ab-0d8d884c5cdf)
+- 00:42 - tests pass ✅
+- 00:57 - deploy step fails. Perhaps I forgot to delete the west table that was no longer in use. 
 
 ```
-┌─────────┬───────────────────────┬────────────┬───────────┬─────────┐
-│ (index) │       indexName       │ countAlpha │ countBeta │  diff   │
-├─────────┼───────────────────────┼────────────┼───────────┼─────────┤
-│    0    │     'efcms-case'      │  1450636   │  1992576  │ 541940  │
-│    1    │ 'efcms-case-deadline' │    3102    │   16468   │  13366  │
-│    2    │ 'efcms-docket-entry'  │  13907091  │ 18270116  │ 4363025 │
-│    3    │    'efcms-message'    │   56535    │  300626   │ 244091  │
-│    4    │     'efcms-user'      │   927765   │  2004226  │ 1076461 │
-│    5    │   'efcms-user-case'   │  1040375   │  1981774  │ 941399  │
-│    6    │   'efcms-work-item'   │   395824   │  767286   │ 371462  │
-└─────────┴───────────────────────┴────────────┴───────────┴─────────┘
-Total Difference: -7551744 (17781328/25333072) 70.19% 
-```
-- 01:45 - clusters quieted, testing looks good, switched colors
-
-```
-    Comparison between ES Clusters (Alpha was destination; Beta was source)
-
-┌─────────┬───────────────────────┬────────────┬───────────┬──────┐
-│ (index) │       indexName       │ countAlpha │ countBeta │ diff │
-├─────────┼───────────────────────┼────────────┼───────────┼──────┤
-│    0    │     'efcms-case'      │  1992576   │  1992576  │  0   │
-│    1    │ 'efcms-case-deadline' │   16468    │   16468   │  0   │
-│    2    │ 'efcms-docket-entry'  │  18270116  │ 18270116  │  0   │
-│    3    │    'efcms-message'    │   300626   │  300626   │  0   │
-│    4    │     'efcms-user'      │  2004226   │  2004226  │  0   │
-│    5    │   'efcms-user-case'   │  1981774   │  1981774  │  0   │
-│    6    │   'efcms-work-item'   │   767286   │  767286   │  0   │
-└─────────┴───────────────────────┴────────────┴───────────┴──────┘
+Error: error initially creating DynamoDB Table (efcms-****-beta) replicas: error creating DynamoDB Table (efcms-****-beta) replica (us-west-1): ValidationException: Failed to create a the new replica of table with name: ‘efcms-****-beta’ because one or more replicas already existed as tables.
+│ 	status code: 400, request id: U7D3BJ9AJJV5D5ARUUJSH0DJ63VV4KQNSO5AEMVJF66Q9ASUAAJG
+│ 
+│   with module.ef-cms_apis.module.dynamo_table_beta.aws_dynamodb_table.efcms-table-east,
+│   on ../template/dynamo-table/dynamo-migration.tf line 15, in resource "aws_dynamodb_table" "efcms-table-east":
+│   15: resource "aws_dynamodb_table" "efcms-table-east" {
 ```
 
-Batch 6 in the books
-
-![batch 6](https://media.giphy.com/media/3FQfBKnOU5B9L0vZt0/giphy.gif?cid=ecf05e47qbowz12gujqgh464x9k8czpulfza71bt8pizr4kb&rid=giphy.gif&ct=g)
-
+- 00:59 - deleted tables `efcms-prod-beta` east & west
+- 01:01 - rerun from failed [CircleCI build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2683/workflows/5689e261-c092-4834-9250-f39bf4635e03)
