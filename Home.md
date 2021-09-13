@@ -8,3 +8,5 @@ In order to better document the actual process and history of releases, we are g
 
 * [Saturday, August 14th, 2021](https://github.com/ustaxcourt/ef-cms/wiki/2021-08-14-(Saturday)-Deployment)
 * [Saturday, August 21st, 2021](https://github.com/ustaxcourt/ef-cms/wiki/2021-08-21-(Saturday)-Deployment)
+* [Saturday, August 28th, 2021](https://github.com/ustaxcourt/ef-cms/wiki/2021-08-28-(Saturday)-Deployment)
+* [Saturday, September 11th, 2021](https://github.com/ustaxcourt/ef-cms/wiki/2021-09-11-(Saturday)-Deployment)
