@@ -45,4 +45,8 @@ The problem is that the pieces are divided by the name of their primary identifi
  
 When we tested this bugfix about one and a half weeks ago, there weren’t as many records, and the migration completed successfully. The activity between then and now pushed this segment past the threshold.
  
-So, going forward we are going to have to reconsider the approach that left this segment overloaded. It’s an issue we have addressed before with Work Items.
+So, going forward we are going to have to reconsider the approach that left this segment overloaded. It’s an issue we have addressed before with Work Items. 
+
+Some related docs to when considering what approach to take:
+
+- [General Guidelines for Secondary Indexes in DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-indexes-general.html)
