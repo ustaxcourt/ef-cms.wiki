@@ -199,11 +199,11 @@ Re-indexing appeared to really slow down at around 3am. Compared with previous d
 
 Usual Deployment:
 
-
+![normal-migration-reindexing](https://user-images.githubusercontent.com/5023502/134373167-5a76642b-31c6-415c-979a-b689ab90e38b.png)
 
 Saturday's deployment:
 
-
+![slow-reindexing](https://user-images.githubusercontent.com/5023502/134373172-b7afc724-9ceb-4b6c-81ce-71f3e35c2ab8.png)
 
 ### Action Items
 
