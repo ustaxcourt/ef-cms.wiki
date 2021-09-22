@@ -2,7 +2,7 @@
 
 This deployment includes new features from Batch 8 and re-attempts a previous deployment that included a few bug fixes. 
 
-That previous deployment failed because one segment had become overloaded with records and the lambda that migrated those records timed out at 15 minutes. We wrote a script to move those old and unused records to partitions based on the month they occurred. This will let us use them in the future for pagination and avoid a hot partition. Performing this action also had the unexpected bonus of our glue jobs from Production to Staging account taking only 2 hours and 16 minutes, down from the most recent attempt 7 hours and 54 minutes.
+That previous deployment failed because one segment had become overloaded with records and the lambda that migrated those records timed out at 15 minutes. We [wrote a script to move those old and unused records to partitions based on the month they occurred](https://github.com/ustaxcourt/ef-cms/pull/1669). This will let us use them in the future for pagination and avoid a hot partition. Performing this action also had the unexpected bonus of our glue jobs from Production to Staging account taking only 2 hours and 16 minutes, down from the most recent attempt 7 hours and 54 minutes.
 
 One thing we observed while deploying this in the staging environments is that the first deploy will fail. A zip file is required to be available, but the deployment builds and prepares that file. Then a script can be run in order to make that file available to the deployment. It's somewhat tedious because this deployment involves a migration, you also need to re-delete the resources (DynmamoDB and Elasticsearch) that Terraform created. 
 
