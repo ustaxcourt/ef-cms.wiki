@@ -41,7 +41,7 @@ Until we can accomplish a more [seamless user experience for deployments](https:
 - 22:46 - ran `./docker-to-ecr.sh latest`
 - 22:47 - account specific finished! ✅
 - 22:47 - run env specific
-- 22:49 - need to add feature flag
+- 22:49 - need to add feature flag for maintenance mode
 
     ```
     $ ./scripts/set-maintenance-mode.sh false prod
@@ -77,23 +77,23 @@ Until we can accomplish a more [seamless user experience for deployments](https:
     copy: s3://dawson.ustaxcourt.gov.efcms.prod.us-west-1.lambdas/maintenance_notify_green.js.zip to s3://dawson.ustaxcourt.gov.efcms.prod.us-west-1.lambdas/maintenance_notify_blue.js.zip
     ```
 
-- 23:29 - delete dynamodb east & west
+- 23:29 - delete DynamoDB East & West tables
 - 23:36 - retry from failed
 - 23:59 - confirm that the deploy table was updated correctly, and the migration will be `alpha` => `beta`
 - 00:10 - migration started
 - 01:12 - migration finished! ✅
-- 01:15 - re-indexing begins
+- 01:15 - re-indexing begins 📈 
 - 01:45 - updated admin pass and CircleCI env var
 - 01:50 - re-ran from failed for readonly smoketests
 
-    NOTE: Observed that the USTC_ADMIN_USER was enabled after failure. Need to gracefully handle a failure and disable the admin account.
+    NOTE: Observed that the `USTC_ADMIN_USER` was enabled after failure. Need to gracefully handle a failure and disable the admin account.
 
 - 1:55 - adjusted admin pass again
 - 1:57 - re-ran smoketests
 - 2:03 - maintenance:disengage
 - 1:57 - re-ran smoketests
 - 2:11 - they pass!
-- 2:11 - observed the USTC_ADMIN_USER is disabled, as is the testAdmissionsClerk acconunt.
+- 2:11 - observed the `USTC_ADMIN_USER` is disabled, as is the `testAdmissionsClerk` account.
 - 2:15 - checked the health of the migration; indexing rate is 80k; 
 
     ```
@@ -209,3 +209,4 @@ Saturday's deployment:
 
 - [ ] Try to replicate removing an IRS Practitioner from a case and see that the record doesn't get removed from Elasticsearch
 - [ ] Work with AWS Support to identify issues during re-indexing.
+- [ ] Add story to make sure that the `USTC_ADMIN_USER` gets disabled if the readonly smoketest script fails.
