@@ -29,6 +29,6 @@ None
 - 00:22 - Switch colors...
 - 00:23 - Disabled `green` api custom domains east & west
 
-Everything looks good. Calling it a home run!
+Everything looks good!
 
 ![home run](https://media.giphy.com/media/3ohzAo5FkZizHXsACc/giphy-downsized.gif?cid=ecf05e474eiw97p5h6hkvtxczym73i7pu6q5km3fjh8kfw38&rid=giphy-downsized.gif&ct=g)
