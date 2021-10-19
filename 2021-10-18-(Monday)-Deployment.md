@@ -61,7 +61,7 @@ Apply complete! Resources: 4 added, 1 changed, 0 destroyed.
 copy: s3://dawson.ustaxcourt.gov.efcms.prod.us-east-1.lambdas/triggers_blue.js.zip to s3://dawson.ustaxcourt.gov.efcms.prod.us-east-1.lambdas/triggers_green.js.zip
 ```
 
-- 00:02 - Redeploy from failed
+- 00:02 - Redeploy from failed [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2887/workflows/bcce24f8-4a5a-49ee-b363-cdcbd162a8bd)
 - 01:14 - Deploy step completes 
 - 01:21 - Smoketests pass! Observed that `USTC_ADMIN_USER` is disabled.
 - 01:22 - Switch colors...
