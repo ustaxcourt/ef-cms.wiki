@@ -1,6 +1,6 @@
 ## General Notes
 
-This deployment mainly consists of the latest batch of work from Flexion. 
+This deployment mainly consists of the latest batch of work from Flexion. See [the stories below](#feature-stories).
 
 Additionally, it commits the change to the `r5.xlarge.elasticsearch` cluster to the project for production, test, and migration. We are doing this after encountering an elevated error rate in the previous week, and [observing healthy garbage collection](https://user-images.githubusercontent.com/5023502/137748600-e803456d-5347-4f50-b9cd-0615647ed3d5.png) since the change. 
 
@@ -61,7 +61,7 @@ Apply complete! Resources: 4 added, 1 changed, 0 destroyed.
 copy: s3://dawson.ustaxcourt.gov.efcms.prod.us-east-1.lambdas/triggers_blue.js.zip to s3://dawson.ustaxcourt.gov.efcms.prod.us-east-1.lambdas/triggers_green.js.zip
 ```
 
-- 00:02 - Redeploy from failed [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2887/workflows/bcce24f8-4a5a-49ee-b363-cdcbd162a8bd)
+- 01:02 - Redeploy from failed [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2887/workflows/bcce24f8-4a5a-49ee-b363-cdcbd162a8bd)
 - 01:14 - Deploy step completes 
 - 01:21 - Smoketests pass! Observed that `USTC_ADMIN_USER` is disabled.
 - 01:22 - Switch colors...
