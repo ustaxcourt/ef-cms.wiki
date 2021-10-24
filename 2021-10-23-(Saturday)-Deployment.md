@@ -88,4 +88,4 @@ $ node shared/admin-tools/elasticsearch/determine-difference-es-index.js prod be
 - 03:13 - Switch colors...
 - 03:16 - Disabled `blue` api custom domains east & west
 
-Things are looking good. Investigating the docket entry and case deadlines that didn't exist in the destination cluster. 🤔 
+Things are looking good. Investigating the docket entry and case deadlines that are missing from the destination cluster. 🤔 
