@@ -45,6 +45,7 @@ $ ./docker-to-ecr.sh latest
 - 22:40 - Observed deploy table looks correct, and migrate flag is true, source table: `beta`, destination table: `alpha`.
 - 23:00 - Deploy step completes 
 - 23:00 - Migration starts. 🤞 
+- 00:06 - Migration completes successfully
 - 02:58 - Reindexing appears to be complete based off of the earlier observations:
 
 ```
