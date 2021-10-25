@@ -89,3 +89,31 @@ $ node shared/admin-tools/elasticsearch/determine-difference-es-index.js prod be
 - 03:16 - Disabled `blue` api custom domains east & west
 
 Things are looking good. Investigating the docket entry and case deadlines that are missing from the destination cluster. 🤔 
+
+## Conclusion
+
+I’m having a hard time figuring out which document is missing because my query to calculate the delta keeps timing out due to the fact that the docket entry index is so huge. 
+
+```
+$ node shared/admin-tools/elasticsearch/determine-difference-es-index.js prod beta efcms-docket-entry
+efcms-search-prod-alpha
+events.js:292
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: read ECONNRESET
+    at TCP.onStreamRead (internal/stream_base_commons.js:209:20)
+Emitted 'error' event on ClientRequest instance at:
+    at Socket.socketErrorListener (_http_client.js:469:9)
+    at Socket.emit (events.js:315:20)
+    at Socket.EventEmitter.emit (domain.js:467:12)
+    at emitErrorNT (internal/streams/destroy.js:106:8)
+    at emitErrorCloseNT (internal/streams/destroy.js:74:3)
+    at processTicksAndRejections (internal/process/task_queues.js:80:21) {
+  errno: -54,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+```
+
+However, for the case deadline records, it’s another example of https://github.com/flexion/ef-cms/issues/9009. The records don’t exist in DynamoDB (either source or destination). At some point in time, these records should have been removed from the source Cluster. Somehow they continue to linger. It must be something intermittently failing deleting these records (and perhaps indexing?) from the cluster. The fix put forth for 9009 so far was a significant refactor that deprecated `efcms-user-case` index and stopped indexing unwanted records into the `efcms-user` index. It appears the underlying problem where some requests are failing to be deleted.
