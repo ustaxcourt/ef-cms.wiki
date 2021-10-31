@@ -53,7 +53,7 @@ aws_iam_role_policy.public_api_authorizer_invocation_policy: Creation complete a
 - 00:58 - Deploy step completes 
 - 01:07 - Smoketests pass! Observed that `USTC_ADMIN_USER` is disabled.
 - 01:07 - Switch colors...
-- 01:53 - Disabled `blue` api custom domains east & west; verified `api.` is working
+- 01:53 - Disabled `green` api custom domains east & west; verified `api.` is working
 
 
 Everything looks good!
