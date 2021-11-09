@@ -48,4 +48,4 @@ aws apigatewayv2 get-api-mappings --domain-name ws-blue.dawson.ustaxcourt.gov --
 aws apigatewayv2 get-api-mappings --domain-name ws-blue.dawson.ustaxcourt.gov --region us-west-1
 ```
 
-🙌 @halprin for the help troubleshooting
+🙌 [@halprin](https://github.com/halprin) for the help troubleshooting
