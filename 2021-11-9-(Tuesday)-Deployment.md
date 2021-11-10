@@ -1,6 +1,6 @@
 ## General Notes
 
-We are reattempting the [previous night's deployment](https://github.com/ustaxcourt/ef-cms/wiki/2021-11-8-(Monday)-Deployment) after importing the missing resources into the terraform state file. We investigated what happened the previous night, and we were unable to identify why the deploy step deleted and then failed to recreate the websocket mapping record during the deploy step. We also ran a terraform plan, and felt confident that tonight's deploy would just refresh those items in state, and not attempt to delete nor recreate them. 
+We are reattempting the [previous night's deployment](https://github.com/ustaxcourt/ef-cms/wiki/2021-11-8-(Monday)-Deployment) after importing the missing resources into the terraform state file. We investigated what happened the previous night, and we were unable to identify why the deploy step deleted and then failed to recreate the websocket mapping record during the deploy step. We also ran a terraform plan, and we felt confident enough that tonight's deploy would just refresh those items in state (not attempting to delete nor recreate them). 
 
 ### Bugfixes
 
