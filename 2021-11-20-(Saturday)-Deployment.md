@@ -23,22 +23,32 @@ We are performing this update after hours, expecting it to conclude between 1am 
 
 ### Timeline
 
-- 21:06 - Created [the Pull Request](hhttps://github.com/ustaxcourt/ef-cms/pull/1766)
-- 22:15 - Run script to setup boolean values in prod deploy table
+- 21:06 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/1807)
+- 21:11 - Run script to setup boolean values in prod deploy table
 
 ```
-$ ./scripts/update-deploy-string-to-boolean.sh prod
+$ ./scripts/setup-external-order-search-flag.sh prod
+$ ./scripts/rename-order-search-flag-to-internal.sh prod
+$ ./scripts/setup-internal-opinion-search-flag.sh prod
 ```
+- 21:13 - Ensure `external-order-search-enabled` flag is `false` (SOON!)
+- 21:13 - Ensure ES and DynamoDB tables are ready for a Migration;
 
-- 22:17 - Ensure ES and DynamoDB tables are ready for a Migration
-- 22:20 - Ran Docker to ECR script
+    - `efcms-prod-beta` tables deleted east and west
+    - `efcms-search-prod-beta` deleted
+    - set `destination-table-version` to `beta`
+    - set `migrate` to `true`
+    - confirmed `source-table-version` is `alpha`
+- 21:18 - Tests pass
+- 21:25 - Ran Docker to ECR script
 
 ```
 $ ./docker-to-ecr.sh latest
 ```
 
-- 22:21 - Tests pass
-- 22:22 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2912/workflows/ca1802f5-533b-4dd9-ad59-97678a6019e3)
+- 21:39 - ... script running painfully slow. DSL Reports Speed Test failed; attempting a reboot.
+
+- 21:26 - Merged the PR [CircleCI Build]()
 - 22:35 - Tests pass; deploy step starts
 - 22:40 - Observed deploy table looks correct, and migrate flag is true, source table: `beta`, destination table: `alpha`.
 - 23:00 - Deploy step completes 
