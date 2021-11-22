@@ -51,9 +51,16 @@ $ ./docker-to-ecr.sh latest
 - 21:26 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2965/workflows/ea5083e5-b84c-4db4-b182-0516d742e342)
 - 21:52 - `e2e-cypress-smoketests-local` fails, retrying from failed [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2965/workflows/523f744c-b474-4a02-b4fd-de8ac591a899)
 - 22:59 - Tests pass; deploy step starts
-- 23:21 - Deploy step fails, 
-- 23:29 - Deleted `beta` tables and clusters as well as blue websockets mapping
+- 23:21 - Deploy step fails, this is due to manually recreated WebSocket mapping records without reimporting into Terraform.
 
+    ```
+    │ Error: error creating API Gateway v2 API mapping: ConflictException: ApiMapping key already exists for this domain name
+    │   with module.ef-cms_apis.module.api-west-blue.aws_apigatewayv2_api_mapping.websocket_mapping,
+    │   with module.ef-cms_apis.module.api-east-blue.aws_apigatewayv2_api_mapping.websocket_mapping,    
+    ```
+
+
+- 23:29 - Deleted `beta` tables and clusters as well as blue websockets mappingn gecords 
 - 00:11 - Deploy step completes 
 - 00:18 - Migration starts. 🤞 
 - 01:11 - Migration completes successfully
