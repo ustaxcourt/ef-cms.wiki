@@ -64,6 +64,6 @@ $ ./docker-to-ecr.sh latest
 - 00:11 - Deploy step completes 
 - 00:18 - Migration starts. 🤞 
 - 01:11 - Migration completes successfully
-- 04:15 - Reindexing appears to be complete; even though the automated script is reporting one missing `efcms-case-deadline` record. I ran the script to calculate the delta, and identified `pk`:`case-deadline|d8547822-b38a-4b95-ad5a-a656c939bb10`,`sk`:`case-deadline|d8547822-b38a-4b95-ad5a-a656c939bb10`. When looking in the database, the record did not exist. This appears to be another example of [this bug](https://github.com/flexion/ef-cms/issues/9009), which we cannot reliably replicate.
+- 04:15 - Reindexing appears to be complete; even though the automated script is reporting one missing `efcms-case-deadline` record. I ran the script to calculate the delta between the two clusters, and I identified `pk`:`case-deadline|d8547822-b38a-4b95-ad5a-a656c939bb10`,`sk`:`case-deadline|d8547822-b38a-4b95-ad5a-a656c939bb10` as the missing record. When looking in the source table, the record did not exist. This appears to be another example of [this bug](https://github.com/flexion/ef-cms/issues/9009) that we cannot reliably replicate where records aren't getting reliably removed from ES after being deleted.
 - 04:23 - Readonly Smoketests pass
 - 04:24 - Switching colors
