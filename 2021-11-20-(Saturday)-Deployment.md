@@ -49,7 +49,7 @@ $ ./docker-to-ecr.sh latest
 - 21:39 - ... script running painfully slow. DSL Reports Speed Test failed; attempting a reboot.
 - 22:35 - ... got the script to complete after tethering off of my phone. have a new modem on the way. 😩 
 - 21:26 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2965/workflows/ea5083e5-b84c-4db4-b182-0516d742e342)
-- 21:52 - `e2e-cypress-smoketests-local` fails, retrying from failed [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2965/workflows/523f744c-b474-4a02-b4fd-de8ac591a899)
+- 21:52 - `e2e-cypress-smoketests-local` fails, retrying from failed [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2965/workflows/523f744c-b474-4a02-b4fd-de8ac591a899/jobs/29000)
 - 22:59 - Tests pass; deploy step starts
 - 23:21 - Deploy step fails, this is due to manually recreated WebSocket mapping records without reimporting into Terraform.
 
@@ -60,10 +60,10 @@ $ ./docker-to-ecr.sh latest
     ```
 
 
-- 23:29 - Deleted `beta` tables and clusters as well as blue websockets mappingn gecords 
+- 23:29 - Deleted `beta` tables and clusters as well as blue websockets mapping records in preparation for [another attempt](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2965/workflows/5e3ddcfd-9ba2-44c7-a322-9ab8254ba48d). 
 - 00:11 - Deploy step completes 
 - 00:18 - Migration starts. 🤞 
 - 01:11 - Migration completes successfully
-- 04:15 - Reindexing appears to be complete based off of the earlier observations:
+- 04:15 - Reindexing appears to be complete; even though the automated script is reporting one missing `efcms-case-deadline` record. I ran the script to calculate the delta, and identified `pk`:`case-deadline|d8547822-b38a-4b95-ad5a-a656c939bb10`,`sk`:`case-deadline|d8547822-b38a-4b95-ad5a-a656c939bb10`. When looking in the database, the record did not exist. This appears to be another example of [this bug](https://github.com/flexion/ef-cms/issues/9009), which we cannot reliably replicate.
 - 04:23 - Readonly Smoketests pass
 - 04:24 - Switching colors
