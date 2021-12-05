@@ -2,6 +2,8 @@
 
 This deployment includes an important bugfix to resolve an issue where the practitioner report was missing information. Additionally, it readies the DAWSON with additional sections for new chambers.
 
+We are deploying to `green`. The current color is `blue`.
+
 ### Attendees
 
 - @mmarcotte
@@ -19,9 +21,9 @@ This deployment includes an important bugfix to resolve an issue where the pract
 
 - 21:20 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/1826)
 - 22:30 - Tests pass
-- 00:00 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/2945/workflows/7d55b1eb-70aa-41aa-ba54-bd72b3d8b258)
-- 00:28 - Tests pass; deploy step starts
-- 00:58 - Deploy step completes 
-- 01:07 - Smoketests pass! Observed that `USTC_ADMIN_USER` is disabled.
-- 01:07 - Switch colors...
-- 01:53 - Disabled `green` api custom domains east & west; verified `api.` is working
+- 23:40 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3004/workflows/5b54a947-f3d1-4b5a-a967-884db7d7fc55)
+- 00:00 - Tests pass; deploy step starts
+- 00:00 - Deploy step completes 
+- 00:00 - Smoketests pass! Observed that `USTC_ADMIN_USER` is disabled.
+- 00:00 - Switch colors...
+- 00:00 - Disabled `blue` api custom domains east & west; verified `api.` is working
