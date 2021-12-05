@@ -27,3 +27,5 @@ We are deploying to `green`. The current color is `blue`.
 - 00:28 - Smoketests pass! Observed that `USTC_ADMIN_USER` is disabled.
 - 00:30 - Switch colors...
 - 00:45 - Disabled `blue` api custom domains east & west; verified `api.` is working
+
+![it's working!](https://media3.giphy.com/media/CuMiNoTRz2bYc/giphy.gif)
