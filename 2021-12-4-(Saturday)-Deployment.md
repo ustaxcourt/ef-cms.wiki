@@ -22,7 +22,7 @@ We are deploying to `green`. The current color is `blue`.
 - 21:20 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/1826)
 - 22:30 - Tests pass
 - 23:40 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3004/workflows/5b54a947-f3d1-4b5a-a967-884db7d7fc55)
-- 00:00 - Tests pass; deploy step starts
+- 23:48 - Tests pass; deploy step starts
 - 00:00 - Deploy step completes 
 - 00:00 - Smoketests pass! Observed that `USTC_ADMIN_USER` is disabled.
 - 00:00 - Switch colors...
