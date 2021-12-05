@@ -24,6 +24,6 @@ We are deploying to `green`. The current color is `blue`.
 - 23:40 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3004/workflows/5b54a947-f3d1-4b5a-a967-884db7d7fc55)
 - 23:48 - Tests pass; deploy step starts
 - 00:18 - Deploy step completes 
-- 00:00 - Smoketests pass! Observed that `USTC_ADMIN_USER` is disabled.
-- 00:00 - Switch colors...
-- 00:00 - Disabled `blue` api custom domains east & west; verified `api.` is working
+- 00:28 - Smoketests pass! Observed that `USTC_ADMIN_USER` is disabled.
+- 00:30 - Switch colors...
+- 00:45 - Disabled `blue` api custom domains east & west; verified `api.` is working
