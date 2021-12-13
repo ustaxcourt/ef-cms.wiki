@@ -29,12 +29,32 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
     - confirmed `source-table-version` is `alpha`
 - 17:22 - Tests pass
 - 17:22 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3039/workflows/101222a7-0aeb-4900-97af-6af765e58c46)
-- : - Tests pass; deploy step starts
-- : - Deploy step completes 
-- : - Migration starts. 🤞 
-- : - Migration completes successfully
-- : - Reindexing appears to be complete; even though the automated script is reporting one missing `efcms-case-deadline` record. I ran the script to calculate the delta between the two clusters, and I identified `pk`:`case-deadline|d8547822-b38a-4b95-ad5a-a656c939bb10`,`sk`:`case-deadline|d8547822-b38a-4b95-ad5a-a656c939bb10` as the missing record. When looking in the source table, the record did not exist. This appears to be another example of [this bug](https://github.com/flexion/ef-cms/issues/9009) that we cannot reliably replicate where records aren't getting reliably removed from ES after being deleted.
-- : - Readonly Smoketests pass
-- : - Switching colors
-- : - Ensure `external-order-search-enabled` flag is `true` (yay!)
-- : - Verify Order search is working
+- 17:33 - Tests pass; deploy step starts
+- 18:04 - Deploy step completes 
+- 18:09 - Migration starts. 🤞 
+- 19:08 - Migration completes successfully
+- 22:44 - Reindexing appears to be complete! 100%
+
+    ```
+    ## prod Index Summary
+    ┌─────────┬───────────────────────┬────────────┬───────────┬──────┐
+    │ (index) │       indexName       │ countAlpha │ countBeta │ diff │
+    ├─────────┼───────────────────────┼────────────┼───────────┼──────┤
+    │    0    │     'efcms-case'      │  1010251   │  1010251  │  0   │
+    │    1    │ 'efcms-case-deadline' │   10004    │   10004   │  0   │
+    │    2    │ 'efcms-docket-entry'  │  9282242   │  9282242  │  0   │
+    │    3    │    'efcms-message'    │   228371   │  228371   │  0   │
+    │    4    │     'efcms-user'      │   162208   │  162208   │  0   │
+    │    5    │   'efcms-work-item'   │   644250   │  644250   │  0   │
+    └─────────┴───────────────────────┴────────────┴───────────┴──────┘
+    ```
+
+- 22:48 - Readonly Smoketests pass
+- 22:50 - Switching colors
+- 22:53 - Ensure `external-order-search-enabled` flag is `true` (yay!)
+- 22:53 - Verify Order search is working 
+- 22:54 - Disable `green` api mappings `api` and `public-api`, east and west.
+
+![heck yah](https://media.giphy.com/media/l4JySAWfMaY7w88sU/giphy-downsized.gif)
+
+
