@@ -55,6 +55,8 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
 - 22:53 - Verify Order search is working 
 - 22:54 - Disable `green` api mappings `api` and `public-api`, east and west.
 
-![heck yah](https://media.giphy.com/media/l4JySAWfMaY7w88sU/giphy-downsized.gif)
+_**Order search is live!**_
+
+![heck ya gif](https://media.giphy.com/media/l4JySAWfMaY7w88sU/giphy-downsized.gif)
 
 
