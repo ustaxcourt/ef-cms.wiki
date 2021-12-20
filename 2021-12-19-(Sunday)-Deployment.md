@@ -34,4 +34,5 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
 - 22:54 - Deploy step completes
 - 23:02 - Readonly Smoketests pass
 - 23:05 - Switched colors
-- 00:00 - Disable `blue` api mappings `api` and `public-api`, east and west.
+- 23:26 - Noticed data in the prod-beta dynamodb table before manual deletion, will review with the team on Monday, December 20, 2021
+- 23:41 - Disable `blue` api mappings `api` and `public-api`, east and west
