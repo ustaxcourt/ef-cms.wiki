@@ -33,5 +33,5 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
 - 22:39 - Failing step manually mitigated, deploy re-started from failed step
 - 22:54 - Deploy step completes
 - 23:02 - Readonly Smoketests pass
-- 00:00 - Switching colors
+- 23:05 - Switched colors
 - 00:00 - Disable `blue` api mappings `api` and `public-api`, east and west.
