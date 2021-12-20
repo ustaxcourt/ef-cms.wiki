@@ -7,6 +7,7 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
 - https://github.com/flexion/ef-cms/issues/8927
 - https://github.com/flexion/ef-cms/issues/8949
 - https://github.com/flexion/ef-cms/issues/8925
+- https://github.com/ustaxcourt/ef-cms/issues/1830
 
 ### Feature Stories
 
