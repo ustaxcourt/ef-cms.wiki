@@ -26,8 +26,8 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
 - 21:45 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/1855)
 - 21:48 - Ran script to setup boolean values in prod deploy table
 - 21:49 - Ensure `external-opinion-search-enabled` flag is `false` (SOON!)
-- 00:00 - Tests pass
-- 00:00 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/)
+- 22:02 - Tests pass
+- 22:08 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/)
 - 00:00 - Tests pass; deploy step starts
 - 00:00 - Deploy step completes
 - 00:00 - Readonly Smoketests pass
