@@ -28,7 +28,7 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
 - 21:49 - Ensure `external-opinion-search-enabled` flag is `false` (SOON!)
 - 22:02 - Tests pass
 - 22:08 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3078/workflows/fc5b344e-43c7-4476-ae20-34d6e9b5bae8)
-- 00:00 - Tests pass; deploy step starts
+- 20:18 - Tests pass; deploy step starts
 - 00:00 - Deploy step completes
 - 00:00 - Readonly Smoketests pass
 - 00:00 - Switching colors
