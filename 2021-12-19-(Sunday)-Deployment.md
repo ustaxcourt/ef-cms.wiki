@@ -1,0 +1,34 @@
+## General Notes
+
+This deployment mainly consists of the latest batch of work from Flexion. See [the stories below](#feature-stories).
+
+### Bugfixes
+
+- https://github.com/flexion/ef-cms/issues/8927
+- https://github.com/flexion/ef-cms/issues/8949
+- https://github.com/flexion/ef-cms/issues/8925
+
+### Feature Stories
+
+- https://github.com/flexion/ef-cms/issues/8714
+- https://github.com/flexion/ef-cms/issues/9225
+- https://github.com/flexion/ef-cms/issues/9210
+- https://github.com/flexion/ef-cms/issues/9261
+- https://github.com/flexion/ef-cms/issues/9211
+
+### Observations
+
+
+
+### Timeline
+
+- 00:00 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/)
+- 00:00 - Run script to setup boolean values in prod deploy table
+- 00:00 - Ensure `external-opinion-search-enabled` flag is `false` (SOON!)
+- 00:00 - Tests pass
+- 00:00 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/)
+- 00:00 - Tests pass; deploy step starts
+- 00:00 - Deploy step completes
+- 00:00 - Readonly Smoketests pass
+- 00:00 - Switching colors
+- 00:00 - Disable `blue` api mappings `api` and `public-api`, east and west.
