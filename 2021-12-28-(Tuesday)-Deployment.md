@@ -16,7 +16,7 @@ This deployment consists of three bugfixes from Flexion.
 
 - 18:38 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/1865)
 - 18:53 - Tests pass
-- 23:30 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms)
+- 23:24 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3090/workflows/f9dfd22d-8be3-4bc5-b00b-196dffa78d6a)
 - 00:00 - Tests pass; deploy step starts
 - 00:00 - Deploy step completes
 - 00:00 - Readonly Smoketests pass
