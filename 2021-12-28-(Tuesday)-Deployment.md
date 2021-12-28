@@ -20,5 +20,5 @@ This deployment consists of three bugfixes from Flexion.
 - 23:33 - Tests pass; deploy step starts
 - 00:04 - Deploy step completes
 - 00:11 - Readonly Smoketests pass
-- 00:00 - Switched colors
+- 00:13 - Switched colors
 - 00:00 - Disable `blue` api mappings `api` and `public-api`, east and west
