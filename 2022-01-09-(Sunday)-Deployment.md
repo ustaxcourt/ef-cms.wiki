@@ -29,7 +29,7 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
     - `efcms-search-prod-beta` deleted
     - confirmed `source-table-version` is `alpha` and the `destination-table-version` is `beta`
 - 17:19 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3126/workflows/f498a7a5-2121-44c0-8b5c-d22cd3397c69)
-- 00:00 - Tests pass; deploy step starts
+- 17:28 - Tests pass; deploy step starts
 - 00:00 - Deploy step completes 
 - 00:00 - Migration starts. 🤞 
 - 00:00 - Migration completes successfully
