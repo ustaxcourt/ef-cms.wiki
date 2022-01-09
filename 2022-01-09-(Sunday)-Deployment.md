@@ -30,8 +30,8 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
     - confirmed `source-table-version` is `alpha` and the `destination-table-version` is `beta`
 - 17:19 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3126/workflows/f498a7a5-2121-44c0-8b5c-d22cd3397c69)
 - 17:28 - Tests pass; deploy step starts
-- 00:00 - Deploy step completes 
-- 00:00 - Migration starts. 🤞 
+- 17:58 - Deploy step completes 
+- 17:58 - Migration starts. 🤞 
 - 00:00 - Migration completes successfully
 - 00:00 - Reindexing appears to be complete! 100%
 
