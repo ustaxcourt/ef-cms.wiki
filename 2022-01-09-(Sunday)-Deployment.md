@@ -33,19 +33,19 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
 - 17:58 - Deploy step completes 
 - 17:58 - Migration starts. 🤞 
 - 19:07 - Migration completes successfully
-- 00:00 - Reindexing appears to be complete! 100%
+- 23:20 - Reindexing appears to be complete! 100%
 
     ```
     ## prod Index Summary
     ┌─────────┬───────────────────────┬────────────┬───────────┬──────┐
     │ (index) │       indexName       │ countAlpha │ countBeta │ diff │
     ├─────────┼───────────────────────┼────────────┼───────────┼──────┤
-    │    0    │     'efcms-case'      │  -------   │  -------  │  0   │
-    │    1    │ 'efcms-case-deadline' │  -------   │  -------  │  0   │
-    │    2    │ 'efcms-docket-entry'  │  -------   │  -------  │  0   │
-    │    3    │    'efcms-message'    │  -------   │  -------  │  0   │
-    │    4    │     'efcms-user'      │  -------   │  -------  │  0   │
-    │    5    │   'efcms-work-item'   │  -------   │  -------  │  0   │
+    │    0    │     'efcms-case'      │  1012527   │  1012527  │  0   │
+    │    1    │ 'efcms-case-deadline' │    9829    │   9829    │  0   │
+    │    2    │ 'efcms-docket-entry'  │  9311152   │  9311152  │  0   │
+    │    3    │    'efcms-message'    │   244995   │  244995   │  0   │
+    │    4    │     'efcms-user'      │   163137   │  163137   │  0   │
+    │    5    │   'efcms-work-item'   │   696812   │  696812   │  0   │
     └─────────┴───────────────────────┴────────────┴───────────┴──────┘
     ```
 
