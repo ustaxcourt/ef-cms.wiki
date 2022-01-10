@@ -50,5 +50,5 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
     ```
 
 - 23:26 - Readonly Smoketests pass
-- 00:00 - Switching colors
-- 00:00 - Disable `green` api mappings `api` and `public-api`, east and west
+- 23:28 - Switching colors
+- 23:36 - Disable `blue` api mappings `api` and `public-api`, east and west
