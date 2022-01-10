@@ -33,7 +33,7 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
 - 17:58 - Deploy step completes 
 - 17:58 - Migration starts. 🤞 
 - 19:07 - Migration completes successfully
-- 23:20 - Reindexing appears to be complete! 100%
+- 23:21 - Reindexing appears to be complete! 100%
 
     ```
     ## prod Index Summary
@@ -49,6 +49,6 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
     └─────────┴───────────────────────┴────────────┴───────────┴──────┘
     ```
 
-- 00:00 - Readonly Smoketests pass
+- 23:26 - Readonly Smoketests pass
 - 00:00 - Switching colors
 - 00:00 - Disable `green` api mappings `api` and `public-api`, east and west
