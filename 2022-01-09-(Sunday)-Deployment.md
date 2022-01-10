@@ -32,7 +32,7 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
 - 17:28 - Tests pass; deploy step starts
 - 17:58 - Deploy step completes 
 - 17:58 - Migration starts. 🤞 
-- 00:00 - Migration completes successfully
+- 19:07 - Migration completes successfully
 - 00:00 - Reindexing appears to be complete! 100%
 
     ```
