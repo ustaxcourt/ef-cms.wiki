@@ -17,6 +17,6 @@ This deployment contains a bugfix from Flexion.
 - 22:59 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3151/workflows/1fdf13f6-dc9c-4897-9e6a-4af23051246b)
 - 23:08 - Tests pass; deploy step starts
 - 23:38 - Deploy step completes
-- 23:-- - Readonly Smoketests pass
-- 23:-- - Switched colors
+- 23:45 - Readonly Smoketests pass
+- 23:47 - Switched colors
 - 00:00 - Disable `green` api mappings `api` and `public-api`, east and west
