@@ -40,7 +40,7 @@ This deployment mainly consists of the latest batch of work from Flexion. See [t
     │    5    │   'efcms-work-item'   │   810408   │  810408   │  0   │
     └─────────┴───────────────────────┴────────────┴───────────┴──────┘
     ```
-- --:-- - Manually approved the `wait-for-reindex` step in CircleCI
-- --:-- - Readonly Smoketests pass
-- --:-- - Switching colors
-- --:-- - Disable `blue` api mappings `api` and `public-api`, east and west
+- 23:55 - Manually approved the `wait-for-reindex` step in CircleCI
+- 23:58 - Readonly Smoketests pass
+- 00:01 - Switching colors
+- 00:06 - Disable `blue` api mappings `api` and `public-api`, east and west
