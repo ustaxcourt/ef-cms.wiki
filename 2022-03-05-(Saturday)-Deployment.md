@@ -11,7 +11,7 @@ This deployment consists of the latest batch of work from Flexion. See [the bugf
 
 ### Observations
 
-- Account-specific terraform overwrote the `archived-logs` role ARN because it was set up outside of terraform. Will add an OpEx task to define this ARN in terraform and re-deploy.
+- Account-specific terraform overwrote the `snapshot-access` role ARN because it was set up outside of terraform. Will add an OpEx task to define this ARN in terraform and re-deploy.
 
 ### Timeline
 
