@@ -11,7 +11,7 @@ This deployment contains the latest assortment of work from Flexion. See [the st
 
 ### Observations
 
-
+- Docker container could have been published to the production registry after it was confirmed to be working in the staging environment.
 
 ### Timeline
 
