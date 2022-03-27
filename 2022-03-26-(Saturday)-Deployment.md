@@ -23,7 +23,7 @@ This deployment contains the latest assortment of work from Flexion. See [the st
 - 23:25 - Integration tests fail
 - 23:29 - Restarted the [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3229/workflows/46fd9cd0-b87f-4602-bc99-9ee5b138de41)
 - 23:37 - Tests pass; deploy step starts
-- --:-- - Deploy step completes
-- --:-- - Read-only smoketests pass
-- --:-- - Switched colors
-- --:-- - Disabled `green` api mappings `api` and `public-api`, east and west
+- 00:01 - Deploy step completes
+- 00:07 - Read-only smoketests pass
+- 00:08 - Switched colors
+- 00:09 - Disabled `green` api mappings `api` and `public-api`, east and west
