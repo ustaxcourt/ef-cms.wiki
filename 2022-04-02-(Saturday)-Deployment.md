@@ -9,7 +9,7 @@ This deployment contains the latest assortment of work from Flexion. See [the st
 
 ### Observations
 
-- Likely the `beta` DynamoDB table from a previous deployment still existed in west. It's a good idea to verify before every deploy.
+- Likely the (unused) `beta` DynamoDB table from a previous deployment still existed in west. It's a good idea to verify before every deploy.
 
 ### Timeline
 
