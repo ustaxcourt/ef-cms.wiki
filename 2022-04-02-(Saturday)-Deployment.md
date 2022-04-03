@@ -28,7 +28,7 @@ This deployment contains the latest assortment of work from Flexion. See [the st
 
 (2022-04-03)
 
-- 00:00 - Deploy stalls (deletion process not yet complete; `beta` ES cluster still exists when the Web API step is reached)
+- 00:00 - Deploy stalls (deletion process not yet complete; `beta` ES cluster still exists when the Web API step is reached but Setup ES Index step is unable to complete)
 - 00:11 - Deploy step canceled
 - 00:11 - Restarted the [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3258/workflows/f06d84ae-6776-49c2-8db5-c1b9056111c6)
 - 00:35 - Deploy step completes
