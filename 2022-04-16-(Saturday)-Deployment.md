@@ -28,7 +28,7 @@ This deployment contains the latest assortment of work from Flexion. See [the st
 - 23:26 - Docker container version 1.3.0 built and published to the production ECR
 - 23:33 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3306/workflows/84a027a0-76a0-45c1-ad7d-50598a02ecc9)
 - 23:41 - Tests pass; deploy step starts
-- 00:00 - Deploy step completes
-- 00:00 - Read-only smoketests pass
-- 00:00 - Switched colors
-- 00:00 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 23:51 - Deploy step completes
+- 00:01 - Read-only smoketests pass
+- 00:02 - Switched colors
+- 00:04 - Disabled `green` api mappings `api` and `public-api`, east and west
