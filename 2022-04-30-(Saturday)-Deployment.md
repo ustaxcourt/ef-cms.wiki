@@ -28,3 +28,4 @@ This deployment contains the latest assortment of work from Flexion. See [the st
 - 00:01 - Read-only smoketests pass
 - 00:02 - Switched colors
 - 00:04 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 00:29 - Replaced bucket policy on `us-east-1`'s `documents` bucket
