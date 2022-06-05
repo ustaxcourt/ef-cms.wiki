@@ -26,7 +26,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 (2022-06-04)
 
-- 23:16 - Docker container version 1.4.0 built and published to the production ECR
+- 23:16 - Docker container version 1.6.0 built and published to the production ECR
 - 23:23 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3505/workflows/9eb1829b-73ea-41bd-93e3-1e266c7b593e)
 - 23:32 - Tests pass; deploy step starts
 - 23:56 - Deploy step completes
