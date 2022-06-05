@@ -15,7 +15,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 ### Observations
 
-
+- [Certificate errors during the read-only smoketests](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3505/workflows/9eb1829b-73ea-41bd-93e3-1e266c7b593e/jobs/36580?invite=true#step-112-61) - will discuss with the team on Monday
 
 ### Timeline
 
