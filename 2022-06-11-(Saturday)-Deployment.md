@@ -29,7 +29,42 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 23:08 - Ran Environment Specific
 
 ```
+Terraform will perform the following actions:
 
+  # aws_iam_role_policy.lambda_policy will be updated in-place
+  ~ resource "aws_iam_role_policy" "lambda_policy" {
+        id     = "lambda_role_prod:lambda_policy_prod"
+        name   = "lambda_policy_prod"
+      ~ policy = jsonencode(
+          ~ {
+              ~ Statement = [
+                    # (11 unchanged elements hidden)
+                    {
+                        Action   = [
+                            "execute-api:Invoke",
+                            "execute-api:ManageConnections",
+                        ]
+                        Effect   = "Allow"
+                        Resource = [
+                            "arn:aws:execute-api:us-east-1:980423577122:*",
+                            "arn:aws:execute-api:us-west-1:980423577122:*",
+                        ]
+                    },
+                  ~ {
+                      ~ Action   = "SNS:Publish" -> "sns:Publish"
+                        # (2 unchanged elements hidden)
+                    },
+                  + {
+                      + Action   = "sns:Subscribe"
+                      + Effect   = "Allow"
+                      + Resource = "arn:aws:sns:us-east-1:980423577122:bounced_service_emails_prod"
+                    },
+                ]
+                # (1 unchanged element hidden)
+            }
+        )
+        # (1 unchanged attribute hidden)
+    }
 ```
 
 - 23:23 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3505/workflows/9eb1829b-73ea-41bd-93e3-1e266c7b593e)
