@@ -67,9 +67,19 @@ Terraform will perform the following actions:
     }
 ```
 
-- 23:23 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3505/workflows/9eb1829b-73ea-41bd-93e3-1e266c7b593e)
-- 23:32 - Tests pass; deploy step starts
-- 23:56 - Deploy step completes
-- 00:02 - Read-only smoketests pass
-- 00:04 - Switched colors
-- 00:05 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 23:19 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3545/workflows/c67ae0a1-f706-4c84-a21a-8d0113c147cd)
+- 23:28 - Tests pass; deploy step starts
+- 23:45  - Deploy step fails
+- 23:45  - Run script
+
+```
+./setup-bounce-handler-deploy-file.sh                                                                                                                 
+...
+copy: s3://dawson.ustaxcourt.gov.efcms.prod.us-east-1.lambdas/bounce_handler_green.js.zip to s3://dawson.ustaxcourt.gov.efcms.prod.us-east-1.lambdas/bounce_handler_blue.js.zip
+```
+
+- 23:46 - Re-Run from failed
+- 23:57 - Deploy step completes
+- 00:03 - Read-only smoketests pass
+- 00:05 - Switched colors
+- 00:05 - Disabled `blue` api mappings `api` and `public-api`, east and west
