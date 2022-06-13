@@ -1,6 +1,6 @@
 ## General Notes
 
-This deployment contains the latest assortment of work from Flexion. See the [bug fixes](#bugfixes) and [stories](#feature-stories) below.
+This deployment contains the latest assortment of work from Flexion. See the [stories](#feature-stories) below.
 
 ### Feature Stories
 
@@ -10,9 +10,6 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 * https://github.com/flexion/ef-cms/issues/9331
 * https://github.com/flexion/ef-cms/issues/9489
 
-### Bug Fixes
-
-
 ### Observations
 
 
@@ -20,10 +17,10 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 (2022-06-10)
 
-- 1:35 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/2242)
-- 1:16 - Tests pass
+- 13:35 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/2242)
+- 13:51 - Tests pass
 
-(2022-06-04)
+(2022-06-11)
 
 - 22:30 - Updated Secrets Manager with new secrets
 - 23:08 - Ran Environment Specific
@@ -78,7 +75,7 @@ Terraform will perform the following actions:
 copy: s3://dawson.ustaxcourt.gov.efcms.prod.us-east-1.lambdas/bounce_handler_green.js.zip to s3://dawson.ustaxcourt.gov.efcms.prod.us-east-1.lambdas/bounce_handler_blue.js.zip
 ```
 
-- 23:46 - Re-Run from failed
+- 23:46 - Re-Run from failed [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3545/workflows/657c5d0b-424e-49b5-8edb-bf5e0d1d8510)
 - 23:57 - Deploy step completes
 - 00:03 - Read-only smoketests pass
 - 00:05 - Switched colors
