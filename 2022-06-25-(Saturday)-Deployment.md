@@ -20,7 +20,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 - 16:46 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/2312)
 - 17:03 - Tests pass
-- 17:05 - Docker container version 1.7.0 built and published to the production ECR
+- 17:25 - Docker container version 1.7.0 built and published to the production ECR
 
 
 (2022-06-25)
