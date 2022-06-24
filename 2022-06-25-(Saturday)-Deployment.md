@@ -1,0 +1,30 @@
+## General Notes
+
+This deployment contains the latest assortment of work from Flexion. See the [bug fixes](#bugfixes) and [stories](#feature-stories) below.
+
+### Feature Stories
+
+### Bug Fixes
+
+### Observations
+
+### Timeline
+
+(2022-06-24)
+
+- 11:00 - Created [the Pull Request](...)
+- 11:16 - Tests pass
+- 18:16 - Docker container version 1.7.0 built and published to the production ECR
+
+
+(2022-06-25)
+
+- 19:00 - Merged the PR [CircleCI Build](...)
+- 19:10 - Tests pass; deploy step starts
+- 19:40 - Deploy step completes
+- 19:41 - Migration Starts
+- 20:30 - Re-indexing starts
+- 00:25 - Re-Indexing Completes
+- 00:30 - Read-only smoketests pass
+- 00:34 - Switched colors
+- 00:35 - Disabled `green` api mappings `api` and `public-api`, east and west
