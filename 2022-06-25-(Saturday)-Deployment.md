@@ -25,8 +25,8 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 (2022-06-25)
 
-- 19:00 - Merged the PR [CircleCI Build](...)
-- 19:10 - Tests pass; deploy step starts
+- 19:07 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3590/workflows/1e6d9b38-f4c2-41dd-8575-ffa25fa0fc7c)
+- 19:18 - Tests pass; deploy step starts
 - 19:40 - Deploy step completes
 - 19:41 - Migration Starts
 - 20:30 - Re-indexing starts
