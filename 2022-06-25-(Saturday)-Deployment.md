@@ -27,10 +27,21 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 - 19:07 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3590/workflows/1e6d9b38-f4c2-41dd-8575-ffa25fa0fc7c)
 - 19:18 - Tests pass; deploy step starts
-- 19:40 - Deploy step completes
-- 19:41 - Migration Starts
-- 20:30 - Re-indexing starts
-- 00:25 - Re-Indexing Completes
-- 00:30 - Read-only smoketests pass
-- 00:34 - Switched colors
-- 00:35 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 19:41 - Deploy step completes
+- 19:42 - Migration starts
+- 19:43 - Migration step completes without performing a migration
+- 19:44 - Deployment canceled
+- 19:48 - Deploy table manually altered to force a previously executed migration to run again
+- 19:49 - New build started [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3590/workflows/879d83cf-4f86-47d9-8d99-da03d5902385)
+- 20:00 - Tests pass; deploy step starts
+- 20:24 - Deploy step completes
+- 20:25 - Migration starts
+- 21:19 - Migration complete; re-indexing starts
+- 00:22 - Re-Indexing Completes
+- 00:26 - Read-only smoketests pass
+- 00:28 - Switched colors
+- 00:29 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 00:29 - Source DynamoDB table backup is unable to complete
+- 00:36 - Account-specific terraform is run for the production account
+- 00:39 - Source DynamoDB backup completes
+- 00:47 - Cleanup of migration infrastructure completes
