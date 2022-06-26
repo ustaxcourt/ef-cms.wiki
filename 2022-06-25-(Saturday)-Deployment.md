@@ -39,7 +39,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 (2022-06-26)
 
-- 00:22 - Re-Indexing Completes
+- 00:22 - Re-indexing completes
 - 00:26 - Read-only smoketests pass
 - 00:28 - Switched colors
 - 00:29 - Disabled `green` api mappings `api` and `public-api`, east and west
