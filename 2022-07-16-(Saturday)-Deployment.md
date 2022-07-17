@@ -28,10 +28,10 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 22:45 - Consolidation feature flag created in the production deploy table
 - 23:34 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3667/workflows/362b685e-36d6-4f0e-9e58-7b81518be519)
 - 23:44 - Tests pass; deploy step starts
-- 23:55 - Deploy step completes
+- 23:51 - Deploy step completes
+- 23:58 - Read-only smoketests pass
+- 23:59 - Switched colors
 
 (2022-07-17)
 
-- 00:02 - Read-only smoketests pass
-- 00:04 - Switched colors
-- 00:06 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 00:01 - Disabled `green` api mappings `api` and `public-api`, east and west
