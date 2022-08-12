@@ -23,4 +23,4 @@ This deployment contains a bugfix from Flexion.
 - 00:08 - Deploy step completes
 - 00:16 - Read-only smoketests pass
 - 00:18 - Switched colors
-- 00:19 - Disabled `blue` api mappings `api` and `public-api`, east and west
+- 00:19 - Disabled `green` api mappings `api` and `public-api`, east and west
