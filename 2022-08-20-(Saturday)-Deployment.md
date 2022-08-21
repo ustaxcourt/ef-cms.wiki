@@ -27,5 +27,5 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 - 00:06 - Deploy step completes
 - 00:13 - Read-only smoketests pass
-- 00:16 - Switched colors
-- 00:17 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 00:15 - Switched colors
+- 00:16 - Disabled `green` api mappings `api` and `public-api`, east and west
