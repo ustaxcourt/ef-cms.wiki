@@ -14,7 +14,7 @@ This deployment contains a bugfix from Flexion.
 (2022-08-29)
 
 - 17:51 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/2493)
-- 18:08 - Tests pass
+- 23:38 - Tests pass
 - 23:47 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/3783/workflows/b6d0e70d-989d-4024-9e48-e385d1b924a5)
 - 23:59 - Tests pass; deploy step starts
 
