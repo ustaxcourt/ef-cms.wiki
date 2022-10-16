@@ -50,3 +50,4 @@ In order to better document the actual process and history of releases, we are g
 * [Saturday, September 17th, 2022](https://github.com/ustaxcourt/ef-cms/wiki/2022-09-17-(Saturday)-Deployment)
 * [Saturday, October 1st, 2022](https://github.com/ustaxcourt/ef-cms/wiki/2022-10-01-(Saturday)-Deployment)
 * [Tuesday, October 4th, 2022](https://github.com/ustaxcourt/ef-cms/wiki/2022-10-04-(Tuesday)-Deployment)
+* [Saturday, October 15th, 2022](https://github.com/ustaxcourt/ef-cms/wiki/2022-10-15-(Saturday)-Deployment)
