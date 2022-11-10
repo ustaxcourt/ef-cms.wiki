@@ -1,5 +1,3 @@
-# Rotating Secrets
-
 In order to maintain the security of any environment that contains production like data, we are enforcing a credential rotation every quarter. We will rotate the account passwords for any of the test users in any of the environments that contain production-like data. We will also rotate the credentials for IAM users that access accounts that house these environments.
 
 ## Account Level Users
