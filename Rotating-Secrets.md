@@ -88,3 +88,9 @@ NOTE: You will need to run [setup-test-users.sh](../../shared/admin-tools/user/s
 ```bash
 ./shared/admin-tools/user/setup-test-users.sh
 ```
+
+If the environment is a development environment and uses the development password for the test users, use the `--development` flag when calling the rotate-environment script.
+
+```bash
+npm run secrets:rotate-environment --development
+```
