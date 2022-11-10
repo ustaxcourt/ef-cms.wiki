@@ -71,6 +71,8 @@ The **CircleCI** user is an IAM user that also needs to be rotated in both the P
 
 ## Environment Users
 
+### Environment with Production Data
+
 Any environment with production like data will have a `USTC_ADMIN_USER` and `USTC_ADMIN_PASS` associated with it that is used to create Test Users and perform admin-level operations. These passwords are stored in AWS Secrets Manager.
 
 Additionally, each environment has a number of test users that are created to help aid testing various workflows. The [setup-test-users.sh](../../shared/admin-tools/user/setup-test-users.sh) script runs on every deploy.
@@ -88,6 +90,8 @@ NOTE: You will need to run [setup-test-users.sh](../../shared/admin-tools/user/s
 ```bash
 ./shared/admin-tools/user/setup-test-users.sh
 ```
+
+### Development Environment with Test Data
 
 If the environment is a development environment and uses the development password for the test users, use the `--development` flag when calling the rotate-environment script.
 
