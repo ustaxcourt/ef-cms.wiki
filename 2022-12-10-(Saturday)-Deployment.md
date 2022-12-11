@@ -32,3 +32,4 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 - 00:03 - Switched colors
 - 00:04 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 00:11 - Stamp disposition feature flag removed from the production deploy table
