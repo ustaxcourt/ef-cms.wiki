@@ -4,7 +4,7 @@ This deployment contains the latest work from Flexion. See the [story](#feature-
 
 ### Feature Stories
 
-- https://github.com/ustaxcourt/ef-cms/issues/9664
+- https://github.com/flexion/ef-cms/issues/9664
 
 ### Observations
 
