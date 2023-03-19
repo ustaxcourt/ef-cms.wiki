@@ -55,5 +55,5 @@ Total Difference: 1205 (15492379/15493584) 99.99%
 - 01:21 - Read-only smoketests pass
 - 01:24 - Wait for color switch step reached and manually approved
 - 01:28 - Switched colors
-- 01:29 - Disabled `blue` api mappings `api` and `public-api`, east and west
+- 01:29 - Disabled `green` api mappings `api` and `public-api`, east and west
 - 01:33 - Confirmed that the `e-consent-fields-enabled-feature-flag` feature flag is turned on
