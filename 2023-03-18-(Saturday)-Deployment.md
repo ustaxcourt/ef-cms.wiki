@@ -34,6 +34,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 21:12 - Migration fails - docket # 27303-21, docket entry #5 could not be migrated
 - 21:27 - Failing record identified and manually repaired
 - 21:58 - Migration completes
+- 22:12 - [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/4882/workflows/6fa092cd-9f31-4c05-acc2-6113657a381e) restarted
 
 (2023-03-19)
 
