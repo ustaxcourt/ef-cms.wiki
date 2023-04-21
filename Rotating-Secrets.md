@@ -32,9 +32,9 @@ Perform the following steps to rotate your `AWS_ACCESS_KEY_ID` and `AWS_SECRET_A
     {
       "AccessKey": {
           "UserName": "MyUser",
-          "AccessKeyId": "AKIAIOSFODNN7EXAMPLE",
+          "AccessKeyId": "N3WKEYAKI4H3FEX4MPL3",
           "Status": "Active",
-          "SecretAccessKey": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+          "SecretAccessKey": "n3wlrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
           "CreateDate": "2018-12-14T17:34:16Z"
       }
     }
@@ -42,11 +42,11 @@ Perform the following steps to rotate your `AWS_ACCESS_KEY_ID` and `AWS_SECRET_A
 
 3. Update your local environment variables to use the new credentials, taking note of your old `AWS_ACCESS_KEY_ID` (you will need this later!):
    1. Update the credentials for the profile you use in `~/.aws/credentials` and/or
-   2. Save them to a file that you source when accessing this AWS Account:
+   2. Save them to the file that you source when accessing this AWS Account. (e.g., `scripts/env/aws-accounts/your-file-here.env`)
 
         ```bash
-        export AWS_ACCESS_KEY_ID='AKIAIOSFODNN7EXAMPLE'
-        export AWS_SECRET_ACCESS_KEY='wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY'
+        export AWS_ACCESS_KEY_ID='N3WKEYAKI4H3FEX4MPL3'
+        export AWS_SECRET_ACCESS_KEY='n3wlrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY'
         ```
 
         and then be sure to source that file to start using these new credentials.
