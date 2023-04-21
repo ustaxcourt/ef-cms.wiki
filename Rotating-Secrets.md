@@ -20,13 +20,15 @@ npm run secrets:check
 
 Perform the following steps to rotate your `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`.
 
-1. Run the following command to create a new access key:
+1. Source the environment keys that you use to access USTC's AWS Account (e.g., `. ustc-env ustc-staging`)
+
+2. Run the following command to create a new access key:
 
     ```bash
     aws iam create-access-key --user-name MyUser
     ```
 
-2. The response should include the newly created key information:
+3. The response should include the newly created key information:
 
     ```bash
     {
@@ -40,7 +42,9 @@ Perform the following steps to rotate your `AWS_ACCESS_KEY_ID` and `AWS_SECRET_A
     }
     ```
 
-3. Update your local environment variables to use the new credentials, taking note of your old `AWS_ACCESS_KEY_ID` (you will need this later!):
+    If it returns an error that you have exceeded the quota of having two keys, then you need to delete the key that you are not using via the console.
+
+4. Update your local environment variables to use the new credentials, taking note of your old `AWS_ACCESS_KEY_ID` (you will need this later!):
    1. Update the credentials for the profile you use in `~/.aws/credentials` and/or
    2. Save them to the file that you source when accessing this AWS Account. (e.g., `scripts/env/aws-accounts/your-file-here.env`)
 
