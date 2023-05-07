@@ -23,9 +23,9 @@ This deployment contains the latest assortment of work from Flexion.
 
 (2023-05-07)
 
-- 00:26 - PR #3543 created to fix `deploy-switch-colors-cron` terraform
+- 00:26 - [PR #3543](https://github.com/ustaxcourt/ef-cms/pull/3543) created to fix `deploy-switch-colors-cron` terraform
 - 01:11 - PR checks pass
-- 01:11 - PR #3544 created to deploy to production, checks bypassed
+- 01:11 - [PR #3544](https://github.com/ustaxcourt/ef-cms/pull/3544) created to deploy to production, checks bypassed
 - 01:11 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/5293/workflows/4f457dfe-a04e-4f5e-9468-ffe8ca3c4d4f); deploy step starts
 - 01:20 - Deploy step completes
 - 01:31 - Read-only smoketests pass
