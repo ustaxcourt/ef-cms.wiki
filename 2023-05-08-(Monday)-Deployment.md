@@ -2,13 +2,6 @@
 
 This deployment is a rollback, to revert of the upgrade to the NodeJS 18.x runtime.
 
-### Bugfixes
-
-- 
-
-### Observations
-
-
 ### Timeline
 
 (2023-05-08)
