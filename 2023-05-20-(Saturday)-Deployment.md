@@ -24,7 +24,7 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 21:31 - Migration completes
 - 21:35 - Re-indexing starts
 
-(2023-05-20)
+(2023-05-21)
 
 - 01:44 - Re-indexing appears to be nearly complete
 ```
