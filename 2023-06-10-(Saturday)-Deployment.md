@@ -6,12 +6,10 @@ This deployment contains the latest assortment of work from Flexion.
 
 ### Timeline
 
-(2023-05-31)
-
-- 14:46 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/3606)
 
 (2023-06-09)
 
+- Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/3651)
 - Performed manual steps
 
 (2023-06-10)
