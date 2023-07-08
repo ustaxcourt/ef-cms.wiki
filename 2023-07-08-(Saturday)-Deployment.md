@@ -34,8 +34,8 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 15:10 - Verified no `beta` tables/cluster exist in production
 - 15:10 - Set `migrate` flag to `true` to force a migration
 - 16:18 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/5510/workflows/4ed62a0b-d4bb-4cd3-a38c-564211d78c9e)
-- 16:4x - Deploy step completes
-- 16:4x - Migration starts
+- 16:42 - Deploy step completes
+- 16:49 - Migration starts
 - 17:xx - Migration completes
 - 17:xx - Re-indexing starts
 - xx:xx - Re-indexing appears to be nearly complete
