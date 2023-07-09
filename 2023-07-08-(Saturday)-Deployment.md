@@ -36,20 +36,34 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 16:18 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/5510/workflows/4ed62a0b-d4bb-4cd3-a38c-564211d78c9e)
 - 16:42 - Deploy step completes
 - 16:49 - Migration starts
-- 17:xx - Migration completes
-- 17:xx - Re-indexing starts
-- xx:xx - Re-indexing appears to be nearly complete
+- 17:22 - Migration completes
+- 17:25 - Re-indexing starts
+- 22:48 - Re-indexing appears to not be running: 
 ```
-┌─────────┬───────────────────────┬────────────┬───────────┬───────┐
-│ (index) │       indexName       │ countAlpha │ countBeta │ diff  │
-├─────────┼───────────────────────┼────────────┼───────────┼───────┤
-│    0    │                       │            │           │       │
-└─────────┴───────────────────────┴────────────┴───────────┴───────┘
-Total Difference:
+┌─────────┬───────────────────────┬────────────┬───────────┬─────────┐
+│ (index) │       indexName       │ countAlpha │ countBeta │  diff   │
+├─────────┼───────────────────────┼────────────┼───────────┼─────────┤
+│    0    │     'efcms-case'      │  1053448   │     0     │ 1053448 │
+│    1    │ 'efcms-case-deadline' │    4109    │     0     │  4109   │
+│    2    │ 'efcms-docket-entry'  │  9999233   │     0     │ 9999233 │
+│    3    │    'efcms-message'    │  1700241   │     0     │ 1700241 │
+│    4    │     'efcms-user'      │   184872   │     0     │ 184872  │
+│    5    │   'efcms-work-item'   │  3008471   │     0     │ 3008471 │
+└─────────┴───────────────────────┴────────────┴───────────┴─────────┘
+Total Difference: 15950374 (0/15950374) 0%
 ```
-- xx:xx - Wait for re-index step completes
-- xx:xx - Load tests pass
-- xx:xx - Read-only smoketests pass
-- xx:xx - Wait for color switch step reached and manually approved
-- xx:xx - Switched colors
-- xx:xx - Disabled `green` api mappings `api` and `public-api`, east and west
+- 22:58 - Deleted `beta` tables and cluster
+- 23:34 - Build [restarted](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/5510/workflows/81df0543-c186-40e9-b9ec-fa84583c2f8d)
+- 23:58 - Deploy step completes
+
+(2023-07-09)
+
+- 00:03 - Migration starts
+- 01:06 - Migration completes
+- 01:10 - Re-indexing starts
+- 06:41 - Wait for re-index step completes
+- 06:46 - Load tests pass
+- 06:49 - Read-only smoketests pass
+- 07:14 - Wait for color switch step reached and manually approved
+- 07:17 - Switched colors
+- 07:19 - Disabled `green` api mappings `api` and `public-api`, east and west
