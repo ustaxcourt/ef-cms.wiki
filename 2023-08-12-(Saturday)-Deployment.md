@@ -26,9 +26,19 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 (2023-08-13)
 
-- 00:xx - Re-indexing is over 99% complete
+- 01:36 - Re-indexing is over 99% complete
 ```
-charts n'at
+┌─────────┬───────────────────────┬────────────┬───────────┬──────┐
+│ (index) │       indexName       │ countAlpha │ countBeta │ diff │
+├─────────┼───────────────────────┼────────────┼───────────┼──────┤
+│    0    │     'efcms-case'      │  1055322   │  1055322  │  0   │
+│    1    │ 'efcms-case-deadline' │    3845    │   3845    │  0   │
+│    2    │ 'efcms-docket-entry'  │  10035754  │ 10035754  │  0   │
+│    3    │    'efcms-message'    │  1721091   │  1721091  │  0   │
+│    4    │     'efcms-user'      │   186230   │  186230   │  0   │
+│    5    │   'efcms-work-item'   │  3076356   │  3076366  │  10  │
+└─────────┴───────────────────────┴────────────┴───────────┴──────┘
+Total Difference: -10 (16078598/16078608) 99.99%
 ```
 - 00:xx - Wait for re-index step completes
 - 00:xx - Load tests pass
