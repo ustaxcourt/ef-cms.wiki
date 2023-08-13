@@ -26,7 +26,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 (2023-08-13)
 
-- 01:36 - Re-indexing is over 99% complete
+- 01:32 - Re-indexing is over 99% complete
 ```
 ┌─────────┬───────────────────────┬────────────┬───────────┬──────┐
 │ (index) │       indexName       │ countAlpha │ countBeta │ diff │
@@ -40,9 +40,9 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 └─────────┴───────────────────────┴────────────┴───────────┴──────┘
 Total Difference: -10 (16078598/16078608) 99.99%
 ```
-- 00:xx - Wait for re-index step completes
-- 00:xx - Load tests pass
-- 00:xx - Read-only smoketests pass
-- 01:xx - Wait for color switch step reached and manually approved
-- 01:xx - Switched colors
-- 01:xx - Disabled `blue` api mappings `api` and `public-api`, east and west
+- 01:33 - Wait for re-index step completes
+- 01:38 - Load tests pass
+- 01:41 - Read-only smoketests pass
+- 01:44 - Wait for color switch step reached and manually approved
+- 01:46 - Switched colors
+- 01:48 - Disabled `blue` api mappings `api` and `public-api`, east and west
