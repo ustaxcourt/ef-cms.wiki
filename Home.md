@@ -95,3 +95,4 @@ In order to better document the actual process and history of releases, we are g
 * [Saturday, September 9th, 2023](https://github.com/ustaxcourt/ef-cms/wiki/2023-09-09-(Saturday)-Deployment)
 * [Saturday, September 16th, 2023](https://github.com/ustaxcourt/ef-cms/wiki/2023-09-16-(Saturday)-Deployment)
 * [Saturday, September 23rd, 2023](https://github.com/ustaxcourt/ef-cms/wiki/2023-09-23-(Saturday)-Deployment)
+* [Saturday, September 30th, 2023](https://github.com/ustaxcourt/ef-cms/wiki/2023-09-30-(Saturday)-Deployment)
