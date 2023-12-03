@@ -31,17 +31,17 @@ _none_
 - 17:06 deploy:environment-specific prod
 - 17:30 updated smoketest user account password for circli-ci
 
-(2023-12-02)
-
-- 22:xx - (item goes here)
-
-
 (2023-12-03)
 
-- 00:xx - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/6556/workflows/7c3e58b4-f803-4e5a-becb-06233a2af6fc); deploy step starts
-- 00:xx - Deploy step completes
-- 00:xx - Load tests pass
-- 00:xx - Read-only smoketests pass
-- 00:xx - Wait for color switch step reached
-- 00:xx - Switched colors
-- 01:07 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 23:48 - Merged the PR [https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/6653/workflows/95803aaf-8ecd-45f2-915b-4478a2d66680]
+- 23:57 - Deploy step completes
+
+(2023-12-04)
+- 00:04 - Load tests fail
+- 00:07 - Load tests restarted (default account pass in circle-ci updated to match secrets manager
+- 00:13 - Load tests fail, restarted (updated password for petitionsclerk1 user in cognito)
+- 00:17 - Load tests pass
+- 00:19 - Read-only smoketests pass
+- 00:22 - Wait for color switch step reached
+- 00:25 - Switched colors
+- 00:28 - Disabled `green` api mappings `api` and `public-api`, east and west
