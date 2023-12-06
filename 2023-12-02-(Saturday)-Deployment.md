@@ -25,7 +25,9 @@ _none_
 (2023-11-29)
 
 - 16:36 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4337)
+
 (2023-12-01)
+
 - 16:53 Deployed docker container to prod ECR
 - 17:02 update feature flag
 - 17:06 deploy:environment-specific prod
@@ -33,7 +35,7 @@ _none_
 
 (2023-12-03)
 
-- 23:48 - Merged the PR [https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/6653/workflows/95803aaf-8ecd-45f2-915b-4478a2d66680]
+- 23:48 - [Merged the PR](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/6653/workflows/95803aaf-8ecd-45f2-915b-4478a2d66680)
 - 23:57 - Deploy step completes
 
 (2023-12-04)
