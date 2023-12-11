@@ -20,18 +20,19 @@ _none_
 
 ### Timeline
 
-(2023-12-09)
+(2023-12-01)
 
-- 23:39 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4402)
+- 23:39 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4357)
 
-(2023-12-10)
+(2023-12-02)
 
-- 23:52 Deployed docker container to prod ECR
+- 23:57 Deployed docker container to prod ECR
 
-(2023-12-11)
+(2023-12-03)
 
-- 00:08 - Load tests pass
-- 00:11 - Read-only smoketests pass
-- 00:17 - Wait for color switch step reached
-- 00:19 - Switched colors
-- 00:20 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 00:08 - Load tests fail
+- 00:13 - Load tests pass
+- 00:19 - Smoketests-readonly pass
+- 00:23 - Wait for color switch step reached
+- 00:25 - Switched colors
+- 00:26 - Disabled `blue` api mappings `api` and `public-api`, east and west
