@@ -23,11 +23,12 @@ _none_
 
 (2023-12-16)
 
-- 13:0 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4402)
+- 13:00 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4402)
 
 (2023-12-17)
 
-- 23:52 - Deployed docker container to prod ECR
+- 23:38 - Deployed docker container to prod ECR
+- 23:40 - merged PR
 - 00:11 - Load tests pass
 - 00:14 - Read-only smoketests pass
 - 00:18 - Wait for color switch step reached
