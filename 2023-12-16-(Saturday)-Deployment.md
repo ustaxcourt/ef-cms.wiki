@@ -31,8 +31,8 @@ _none_
 
 - 23:38 - Deployed docker container to prod ECR
 - 23:40 - merged PR
-- 00:11 - Load tests pass
-- 00:14 - Read-only smoketests pass
-- 00:18 - Wait for color switch step reached
-- 00:19 - Switched colors
+- 23:58 - Load tests pass
+- 00:01 - Read-only smoketests pass
+- 00:03 - Wait for color switch step reached
+- 00:06 - Switched colors
 - 00:20 - Disabled `green` api mappings `api` and `public-api`, east and west
