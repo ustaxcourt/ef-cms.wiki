@@ -35,4 +35,4 @@ _none_
 - 00:01 - Read-only smoketests pass
 - 00:03 - Wait for color switch step reached
 - 00:06 - Switched colors
-- 00:20 - Disabled `green` api mappings `api` and `public-api`, east and west
+- 00:10 - Disabled `green` api mappings `api` and `public-api`, east and west
