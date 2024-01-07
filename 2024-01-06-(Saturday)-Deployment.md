@@ -27,14 +27,16 @@ _none_
 (2024-1-5)
 
 - 17:03 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4517)
+- 18:24 - Deployed docker container to prod ECR
 
 (2024-1-6)
+
+- 23:43 - merged PR
+- 23:57 - Load tests pass
+
 (2024-1-7)
 
-- xx:xx - Deployed docker container to prod ECR
-- xx:xx - merged PR
-- xx:xx - Load tests pass
-- xx:xx - Read-only smoketests pass
-- xx:xx - Wait for color switch step reached
-- xx:xx - Switched colors
-- xx:xx - Disabled `blue` api mappings `api` and `public-api`, east and west
+- 00:04 - Read-only smoketests pass
+- 00:06 - Wait for color switch step reached
+- 00:10 - Switched colors
+- 00:11 - Disabled `green` api mappings `api` and `public-api`, east and west
