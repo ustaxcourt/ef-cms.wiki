@@ -37,7 +37,9 @@ _none_
 (2024-1-20)
 
 - 18:19 - Ran deploy-specific steps
-- 18:21 - Merged PR 
+- 18:21 - Merged PR
+- 18:52 - Migration begins
+ 
 
 (2024-1-21)
 
