@@ -57,9 +57,15 @@ Total Difference: 10328 (16698980/16709308) 99.93%
 - 23:09 - Wait for reindex complete
 - 23:13 - load tests pass
 - 23:17 - read-only smoke tests pass
+- 23:19 - Wait for color switch step reached
+- 23:58 - Wait for color switch step approved
+
+
 
 
 (2024-1-21)
 
-- 00:00 - info goes here
+- 00:01 - switched colors to green
+- 00:02 - Disabled `blue` api mappings `api` and `public-api`, east and west 
+
 
