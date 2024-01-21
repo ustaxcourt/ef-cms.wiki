@@ -39,7 +39,11 @@ _none_
 - 18:19 - Ran deploy-specific steps
 - 18:21 - Merged PR
 - 18:52 - Migration begins
- 
+- 19:57 - Migration complete
+- 23:09 - Reindex Complete
+- 23:13 - load tests pass
+- 23:17 - read-only smoke tests pass
+
 
 (2024-1-21)
 
