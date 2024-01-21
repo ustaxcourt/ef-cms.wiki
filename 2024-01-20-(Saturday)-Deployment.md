@@ -40,7 +40,21 @@ _none_
 - 18:21 - Merged PR
 - 18:52 - Migration begins
 - 19:57 - Migration complete
-- 23:09 - Reindex Complete
+- 23:03 - Reindex 99.93 Complete
+```
+┌─────────┬────────────┬───────────┬──────┬───────────────────────┐
+│ (index) │ countAlpha │ countBeta │ diff │       indexName       │
+├─────────┼────────────┼───────────┼──────┼───────────────────────┤
+│    0    │  1822907   │  1821878  │ 1029 │    'efcms-message'    │
+│    1    │  10212986  │ 10210320  │ 2666 │ 'efcms-docket-entry'  │
+│    2    │  1064085   │  1063926  │ 159  │     'efcms-case'      │
+│    3    │    3917    │   3916    │  1   │ 'efcms-case-deadline' │
+│    4    │   192872   │  192815   │  57  │     'efcms-user'      │
+│    5    │  3412541   │  3406125  │ 6416 │   'efcms-work-item'   │
+└─────────┴────────────┴───────────┴──────┴───────────────────────┘
+Total Difference: 10328 (16698980/16709308) 99.93%
+```
+- 23:09 - Wait for reindex complete
 - 23:13 - load tests pass
 - 23:17 - read-only smoke tests pass
 
