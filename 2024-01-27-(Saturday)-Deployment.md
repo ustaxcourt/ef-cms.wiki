@@ -22,7 +22,7 @@ _none_
 - 16:23 - Docker container version 3.0.25 built and published to the production ECR
 - 23:28 - Merged PR
 - 23:45 - load tests pass
-- 23:xx - read-only smoke tests pass
+- 23:48 - read-only smoke tests pass
 - 23:xx - Wait for color switch step reached
 - 23:xx - Wait for color switch step approved
 
