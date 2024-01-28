@@ -23,6 +23,7 @@ _none_
 
 (2024-1-27)
 
+- 16:23 - Docker container version 3.0.25 built and published to the production ECR
 - 23:xx - Ran deploy-specific steps
 - 23:xx - Merged PR
 - 23:xx - load tests pass
