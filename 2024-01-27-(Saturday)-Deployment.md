@@ -24,12 +24,12 @@ _none_
 - 23:45 - load tests pass
 - 23:48 - read-only smoke tests pass
 - 23:50 - Wait for color switch step reached
-- 23:xx - Wait for color switch step approved
 
 
 (2024-1-28)
 
-- 00:xx - switched colors to blue
-- 00:xx - Disabled `green` api mappings `api` and `public-api`, east and west 
+- 00:00 - Wait for color switch step approved
+- 00:03 - switched colors to blue
+- 00:04 - delete `green` api mappings `api` and `public-api`, east and west 
 
 
