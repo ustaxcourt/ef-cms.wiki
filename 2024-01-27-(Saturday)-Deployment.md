@@ -23,7 +23,7 @@ _none_
 - 23:28 - Merged PR
 - 23:45 - load tests pass
 - 23:48 - read-only smoke tests pass
-- 23:xx - Wait for color switch step reached
+- 23:50 - Wait for color switch step reached
 - 23:xx - Wait for color switch step approved
 
 
