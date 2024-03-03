@@ -19,7 +19,7 @@ _none_
 
 (2024-3-01)
 
-- 23:xx - Docker container version 3.0.25 built and published to the production ECR
+- 23:xx - Docker container version 3.1.3 built and published to the production ECR
 - 23:xx - Merged PR
 - 23:xx - load tests pass
 - 23:xx - read-only smoke tests pass
