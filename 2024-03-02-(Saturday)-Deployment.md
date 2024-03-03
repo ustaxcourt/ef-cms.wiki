@@ -37,14 +37,16 @@ _none_
 - 23:31 - Merged PR
 - 23:48 - Deploy steps complete
 - 23:58 - load tests pass
-- 23:xx - read-only smoke tests pass
-- 23:xx - Wait for color switch step reached
 
 
 (2024-3-02)
 
-- 00:00 - Wait for color switch step approved
-- 00:00 - switched colors to green
-- 00:00 - delete `blue` api mappings `api` and `public-api`, east and west 
+- 00:01 - read-only smoke tests pass
+- 00:02 - Wait for color switch step reached
+- 00:03 - Wait for color switch step approved
+- 00:07 - switched colors to green
+- 00:07 - backup-source-dynamo-table 
+- 00:08 - delete `blue` api mappings `api` and `public-api`, east and west
+
 
 
