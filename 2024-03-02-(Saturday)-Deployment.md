@@ -33,8 +33,9 @@ _none_
 
 (2024-3-01)
 
-- 23:xx - Docker container version 3.1.3 built and published to the production ECR
-- 23:xx - Merged PR
+- 23:29 - Docker container version 3.1.3 built and published to the production ECR
+- 23:31 - Merged PR
+- 23:48 - Deploy steps complete
 - 23:xx - load tests pass
 - 23:xx - read-only smoke tests pass
 - 23:xx - Wait for color switch step reached
