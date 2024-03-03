@@ -31,7 +31,7 @@ _none_
 - 11:21 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4626)
 
 
-(2024-3-01)
+(2024-3-02)
 
 - 23:29 - Docker container version 3.1.3 built and published to the production ECR
 - 23:31 - Merged PR
@@ -39,7 +39,7 @@ _none_
 - 23:58 - load tests pass
 
 
-(2024-3-02)
+(2024-3-03)
 
 - 00:01 - read-only smoke tests pass
 - 00:02 - Wait for color switch step reached
