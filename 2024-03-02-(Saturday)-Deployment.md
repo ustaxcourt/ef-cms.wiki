@@ -1,31 +1,35 @@
-### Includes
+## General Notes
 
-| Ticket/Task | Type | Other Contributors | PR Made By |
-| --- | --- | --- | --- |
-| | | | @mmarcotte #4688 |
-| | | | @rachelschneiderman #4686 |
-| | | | @rachelschneiderman #4684 |
-| | | | @zRogersFlexion #4675 |
-| | | | @TomElliottFlexion #4673 |
-| | | | @codyseibert #4666 |
-| | | | @mmarcotte #4657 |
-| | | | @pixiwyn #4651 |
-| | | | @cruzjone-flexion #4640 |
-| | | | @cruzjone-flexion #4639 |
-| | | | @cruzjone-flexion #4638 |
-| | | | @nechama-krigsman #4636 |
-| | | | @jimlerza #4632 |
-| | | | @mmarcotte #4627 |
-| | | | @rachelschneiderman #4623 |
-| | | | @jimlerza #4617 |
-| | | | @cruzjone-flexion #4616 |
-| | | | @jimlerza #4615 |
-| | | | @cruzjone-flexion #4612 |
-| | | | @TomElliottFlexion #4603 |
-| | | | @cruzjone-flexion #4602 |
-| | | | @jtdevos #4585 |
-| | | | @codyseibert #4579 |
-| | | | @jasonfu9966 #4578 |
+This deployment contains the latest assortment of work from Flexion. See the [bug fixes](#bugfixes) and [stories](#feature-stories) below.
+
+### Feature Stories
+
+- https://github.com/flexion/ef-cms/issues/9583
+
+### Observations
+
+_none_ 
+
+### Timeline
+
+(2024-1-26)
+
+- 15:57 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4606)
 
 
-### Manual steps
+(2024-3-01)
+
+- 23:xx - Docker container version 3.0.25 built and published to the production ECR
+- 23:xx - Merged PR
+- 23:xx - load tests pass
+- 23:xx - read-only smoke tests pass
+- 23:xx - Wait for color switch step reached
+
+
+(2024-3-02)
+
+- 00:00 - Wait for color switch step approved
+- 00:00 - switched colors to blue
+- 00:00 - delete `green` api mappings `api` and `public-api`, east and west 
+
+
