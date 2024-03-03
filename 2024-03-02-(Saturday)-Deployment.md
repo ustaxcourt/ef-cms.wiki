@@ -29,7 +29,7 @@ _none_
 (2024-3-02)
 
 - 00:00 - Wait for color switch step approved
-- 00:00 - switched colors to blue
-- 00:00 - delete `green` api mappings `api` and `public-api`, east and west 
+- 00:00 - switched colors to green
+- 00:00 - delete `blue` api mappings `api` and `public-api`, east and west 
 
 
