@@ -33,7 +33,7 @@ This updates the password in Cognito for the `USTC_ADMIN_USER`, and then it upda
 NOTE: You will need to run [setup-test-users.sh](../../shared/admin-tools/user/setup-test-users.sh) script to update the users or wait for the next deploy. You will also need to run the `setup-glued-judges.ts` script to update the passwords of the judge users.
 
 ```bash
-./scripts/user/setup-test-users.sh
+DEPLOYING_COLOR=<CURRENT_COLOR> ./scripts/user/setup-test-users.sh <ENV>
 npx ts-node --transpile-only ./scripts/user/setup-glued-judges.ts
 ```
 
