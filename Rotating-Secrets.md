@@ -34,7 +34,7 @@ NOTE: You will need to run [setup-test-users.sh](../../shared/admin-tools/user/s
 
 ```bash
 ./shared/admin-tools/user/setup-test-users.sh
-npx ts-node --transpile-only ./shared/admin-tools/user/setup-glued-judges.ts
+npx ts-node --transpile-only ./scripts/user/setup-glued-judges.ts
 ```
 
 ### Development Environment with Test Data
