@@ -30,9 +30,9 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 23:48 - load tests complete
 - 23:55 - smoketests-readonly complete
 - 23:58 - Wait for color switch step reached and manually approved
+- 23:59 - Disabled `green` api mappings `api` and `public-api`, east and west
 
 (2024-03-24)
 
-- 00:00 - Switched colors
-- 00:01 - Disabled `green` api mappings `api` and `public-api`, east and west
-- 00:05 - Maintenance mode disengaged
+- 00:01 - switch-colors
+- 00:02 - delete-api-mappings
