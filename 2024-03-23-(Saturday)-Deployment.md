@@ -10,7 +10,8 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 
 ### Bug Fixes
-https://github.com/flexion/ef-cms/issues/10264
+
+- https://github.com/flexion/ef-cms/issues/10264
 
 ### Observations
 
@@ -18,7 +19,7 @@ https://github.com/flexion/ef-cms/issues/10264
 
 (2024-03-22)
 
-- 16:06 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4746)
+- 11:06 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4776)
 
 (2024-03-23)
 
