@@ -17,8 +17,8 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 (2024-03-16)
 
 - 23:14 - Deployed Docker container `3.1.5` to the Production ECR
-- 23:21 - Deployed `environment-specific`
-- 23:23 - Deployed `account-specific`
+- 23:21 - Deployed `environment-specific` terraform
+- 23:23 - Deployed `account-specific` terraform
 - 23:29 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/7563/workflows/6fb57e6a-ae5f-40da-a797-1c54c2232f71)
 - 23:31 - Maintenance mode engaged
 - 23:32 - Deploy step starts
