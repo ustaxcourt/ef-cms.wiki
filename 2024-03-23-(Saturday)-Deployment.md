@@ -35,5 +35,5 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 (2024-03-24)
 
 - 00:00 - Switched colors
-- 00:01 - Disabled `blue` api mappings `api` and `public-api`, east and west
+- 00:01 - Disabled `green` api mappings `api` and `public-api`, east and west
 - 00:05 - Maintenance mode disengaged
