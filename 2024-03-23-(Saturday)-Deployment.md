@@ -28,7 +28,8 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 23:32 - Deploy step starts
 - 23:42 - Deploy step completes
 - 23:48 - load tests complete
-- 23:xx - Wait for color switch step reached and manually approved
+- 23:55 - smoketests-readonly complete
+- 23:58 - Wait for color switch step reached and manually approved
 
 (2024-03-24)
 
