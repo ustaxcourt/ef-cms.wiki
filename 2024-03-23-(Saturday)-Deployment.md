@@ -23,7 +23,7 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 (2024-03-23)
 
-- 23:xx - Deployed Docker container `3.1.5` to the Production ECR
+- 23:xx - Deployed Docker container `3.1.6` to the Production ECR
 - 23:xx - Deployed `environment-specific`
 - 23:xx - Deployed `account-specific`
 - 23:xx - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/7563/workflows/6fb57e6a-ae5f-40da-a797-1c54c2232f71)
