@@ -4,12 +4,14 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 ### Feature Stories
 
-- https://github.com/flexion/ef-cms/issues/xxxxx
+- https://github.com/flexion/ef-cms/issues/10068
 
 
 ### Bug Fixes
 
-- https://github.com/flexion/ef-cms/issues/xxxxx
+- https://github.com/flexion/ef-cms/issues/10223
+- https://github.com/flexion/ef-cms/issues/10270
+
 
 ### Observations
 
