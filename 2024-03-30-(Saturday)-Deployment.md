@@ -9,8 +9,10 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 ### Bug Fixes
 
+- https://github.com/flexion/ef-cms/issues/10322
 - https://github.com/flexion/ef-cms/issues/10223
 - https://github.com/flexion/ef-cms/issues/10270
+
 
 
 ### Observations
