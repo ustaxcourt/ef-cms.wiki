@@ -26,7 +26,7 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 23:33 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/7678/workflows/ae4b0f82-f086-48a0-8478-13e0b63411d9)
 - 23:33 - Deploy step starts
 - 23:43 - Deploy step completes
-- 23:xx - load tests complete
+- 23:52 - load tests complete
 - 23:xx - smoketests-readonly complete
 - 23:xx - Wait for color switch step reached and manually approved
 - 23:xx - Disabled `blue` api mappings `api` and `public-api`, east and west
