@@ -28,10 +28,10 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 23:43 - Deploy step completes
 - 23:52 - load tests complete
 - 23:56 - smoketests-readonly complete
-- 23:xx - Wait for color switch step reached and manually approved
-- 23:xx - Disabled `blue` api mappings `api` and `public-api`, east and west
 
 (2024-03-31)
 
-- 00:xx - switch-colors
-- 00:xx - delete-api-mappings
+- 00:03 - Wait for color switch step reached and manually approved
+- 00:05 - Disabled `blue` api mappings `api` and `public-api`, east and west
+- 00:06 - switch-colors
+- 00:08 - delete-api-mappings
