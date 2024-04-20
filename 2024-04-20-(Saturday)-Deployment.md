@@ -20,10 +20,10 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 (2024-04-19)
 
 - 16:32 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4850)
+- 17:04 - Deployed docker container to prod ECR
 
 (2024-04-20)
 
-- 17:04 - Deployed docker container to prod ECR
 - 23:xx - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/7678/workflows/ae4b0f82-f086-48a0-8478-13e0b63411d9)
 - 23:xx - Deploy step starts
 - 23:xx - Deploy step completes
