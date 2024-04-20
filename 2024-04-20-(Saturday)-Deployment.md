@@ -4,8 +4,9 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 ### Feature Stories
 
-- xxx
-- xxx
+- https://github.com/flexion/ef-cms/issues/10007
+- https://github.com/flexion/ef-cms/issues/10149
+- https://github.com/flexion/ef-cms/issues/10162
 
 
 ### Bug Fixes
