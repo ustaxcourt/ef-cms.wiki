@@ -11,8 +11,8 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 ### Bug Fixes
 
-- xxx
-- xxx
+- https://github.com/flexion/ef-cms/issues/10270
+- https://github.com/flexion/ef-cms/issues/10307
 
 ### Observations
 
