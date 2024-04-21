@@ -25,7 +25,7 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 (2024-04-20)
 
-- 23:xx - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/7678/workflows/ae4b0f82-f086-48a0-8478-13e0b63411d9)
+- 23:29 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/7772/workflows/7b4e5405-659c-4095-87d0-40ba5f94f706)
 - 23:xx - Deploy step completes
 - 23:xx - load tests complete
 - 23:xx - smoketests-readonly complete
