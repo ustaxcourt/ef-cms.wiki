@@ -33,6 +33,6 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 (2024-04-21)
 
 - 00:xx - Wait for color switch step reached and manually approved
-- 00:xx - Disabled `green` api mappings `api` and `public-api`, east and west
+- 00:xx - Disabled `blue` api mappings `api` and `public-api`, east and west
 - 00:xx - switch-colors
 - 00:xx - delete-api-mappings
