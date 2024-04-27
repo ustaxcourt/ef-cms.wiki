@@ -22,14 +22,14 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 16:53 - Restarted deployment [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/7830/workflows/97dda40a-71ba-4296-b94e-89eae97da5b9)
 - 17:18 - Deploy step completes
 - 17:27 - Delete API Mappings
-- 17: - Migration Starts
-- 17: - Migration Completes
-- 17: - Reindex Starts
-- 17: - Reindex Completes (0h 0m total)
-- 17: - Reintroduce API Mappings
-- 23:51 - load tests complete
-- 23:54 - smoketests-readonly complete
-- 17: - Delete API Mappings
+- 17:31 - Migration Starts
+- 18:28 - Migration Completes
+- 18:29 - Reindex Starts
+- 21:12- Reindex Completes (2h 43m total)
+- 22:34 - Reintroduce API Mappings
+- 22:39 - load tests complete
+- 22:43 - smoketests-readonly complete
+- 22:44 - Delete API Mappings
 
 (2024-04-27)
 
