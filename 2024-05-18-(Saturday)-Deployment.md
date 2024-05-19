@@ -34,5 +34,5 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 (2024-05-19)
 - 00:01 - switch-colors blue -> green
 - 00:02 - delete-api-mappings
-- 00:08 - Judge Colvin removal script complete
+- 00:08 - user account removal script complete
 
