@@ -31,6 +31,6 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 23:50 - smoketests-readonly complete
 - 23:58 - Wait for color switch step reached and manually approved
 
-(2024-05-05)
+(2024-05-19)
 - 00:01 - switch-colors blue -> green
 - 00:02 - delete-api-mappings
