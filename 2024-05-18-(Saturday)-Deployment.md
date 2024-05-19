@@ -4,18 +4,24 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 ### Feature Stories
 
+- https://github.com/flexion/ef-cms/issues/10281
+- https://github.com/flexion/ef-cms/issues/10361
+
 ### Bug Fixes
-- https://github.com/flexion/ef-cms/issues/10296
+
+- https://github.com/flexion/ef-cms/issues/10385
+- https://github.com/flexion/ef-cms/issues/10383
+- https://github.com/flexion/ef-cms/issues/10381
 
 
 ### Observations
 
 ### Timeline
 
-(2024-05-16)
+(2024-05-17)
 
 - 17:48 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/4931)
-- 17:xx - Deployed docker container `4.0.6` to prod ECR
+- 19:10 - Deployed docker container `4.0.6` to prod ECR
 
 (2024-05-18)
 
