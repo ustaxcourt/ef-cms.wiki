@@ -25,7 +25,7 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 17:31 - Migration Starts
 - 18:28 - Migration Completes
 - 18:29 - Reindex Starts
-- 21:12- Reindex Completes (2h 43m total)
+- 21:12 - Reindex Completes (2h 43m total)
 - 22:34 - Reintroduce API Mappings
 - 22:39 - load tests complete
 - 22:43 - smoketests-readonly complete
@@ -33,7 +33,7 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 (2024-04-27)
 
-- 23: - Reintroduce API Mappings
+- 23:55 - Reintroduce API Mappings
 - 23:58 - Wait for color switch step reached and manually approved
 
 (2024-04-28)
