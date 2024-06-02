@@ -30,7 +30,6 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 23:58 - Wait for color switch step reached and manually approved
 
 (2024-06-02)
-- 00:xx - switch-colors green -> blue
-- 00:xx - delete-api-mappings
-- 00:xx - user account removal script complete
+- 00:00 - switch-colors green -> blue
+- 00:02 - delete-api-mappings
 
