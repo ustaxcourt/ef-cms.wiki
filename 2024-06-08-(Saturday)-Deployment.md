@@ -23,8 +23,7 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 00:11 - pushed manual config.yml changes [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8100/workflows/9af7320d-6f7b-4d6a-b9f5-a97de73b1037)
 - 00:16 - deploy steps complete
 - 00:25 - loadtests complete
-- 00:xx - smoketests-readonly complete
-- 00:xx - Wait for color switch step reached and manually approved
-- 00:xx - switch-colors blue -> green
-- 00:xx - delete-api-mappings
+- 00:29 - smoketests-readonly complete
+- 00:30 - switch-colors blue -> green
+- 00:32 - delete-api-mappings
 
