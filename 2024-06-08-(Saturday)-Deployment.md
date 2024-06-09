@@ -20,13 +20,10 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 - 00:02 - smoketests-readonly complete
 - 00:04 - deploy-switch-colors-cron fails
-   ```
-   │   on ../../modules/switch-colors-cron/switch-colors.tf line 26, in resource "aws_iam_role_policy" 
-"switch_colors_lambda_policy":
-   │   26:   role = aws_iam_role.lambda_role.id
-   ```
-
-- 00:
+- 00:11 - pushed manual config.yml changes [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8100/workflows/9af7320d-6f7b-4d6a-b9f5-a97de73b1037)
+- 00:16 - deploy steps complete
+- 00:xx - loadtests complete
+- 00:xx - smoketests-readonly complete
 - 00:xx - Wait for color switch step reached and manually approved
 - 00:xx - switch-colors blue -> green
 - 00:xx - delete-api-mappings
