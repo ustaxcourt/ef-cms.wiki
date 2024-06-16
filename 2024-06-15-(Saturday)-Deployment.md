@@ -3,8 +3,7 @@
 This deployment contains the latest assortment of work from Flexion. See the [stories](#feature-stories) below.
 ### Feature Stories
 
-- https://github.com/flexion/ef-cms/issues/10281
-- https://github.com/flexion/ef-cms/issues/10361
+- https://github.com/flexion/ef-cms/issues/10007
 
 
 ### Timeline
