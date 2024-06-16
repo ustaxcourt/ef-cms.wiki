@@ -16,11 +16,11 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 23:43 - ran account-specific deploy  
 - 23:50 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8177/workflows/5785c71c-1725-4937-a7a2-7825aa5d2b46) (failed)
 - 23:56 - Re-ran circle-ci [build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8177/workflows/18bb9d32-de19-4c89-bd23-6d6285678563)
-- 23:xx - Deploy step completes
-- 23:xx - load tests complete
 
 (2024-06-09116
 
+- 00:04 - Deploy step completes
+- 00:xx - load tests complete
 - 00:xx - loadtests complete
 - 00:xx - smoketests-readonly complete
 - 00:xx - switch-colors green -> green
