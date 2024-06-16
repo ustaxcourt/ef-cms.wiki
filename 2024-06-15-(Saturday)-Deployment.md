@@ -13,8 +13,8 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 16:51 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/5052)
 
 (2024-06-15)
-
-- 23:xx - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8099/workflows/8c267c82-c014-48c3-8fd4-915fd9816588)
+- 23:43 - ran account-specific deploy 
+- 23:50 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8099/workflows/8c267c82-c014-48c3-8fd4-915fd9816588)
 - 23:xx - Deploy step completes
 - 23:xx - load tests complete
 
