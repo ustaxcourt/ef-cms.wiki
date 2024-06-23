@@ -30,6 +30,6 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 - 00:02 - load tests complete
 - 00:05 - smoketests-readonly complete
-- 00:xx - switch-colors blue -> green
-- 00:xx - delete-api-mappings
+- 00:11 - switch-colors blue -> green
+- 00:14 - delete-api-mappings
 
