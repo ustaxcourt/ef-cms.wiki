@@ -1,0 +1,26 @@
+## General Notes
+
+This deployment contains the latest assortment of work from Flexion. See the [stories](#feature-stories) below.
+### Feature Stories
+
+- https://github.com/flexion/ef-cms/issues/10007
+
+
+### Timeline
+
+(2024-06-21)
+
+- 16:51 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/5086)
+
+(2024-06-22)
+- 23:xx - ran account-specific deploy  
+- 23:xx - Re-ran circle-ci [build](www.example.com)
+
+(2024-06-23
+
+- 00:xx - Deploy step completes
+- 00:xx - load tests complete
+- 00:xx - smoketests-readonly complete
+- 00:xx - switch-colors blue -> green
+- 00:xx - delete-api-mappings
+
