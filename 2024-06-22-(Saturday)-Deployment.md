@@ -1,10 +1,17 @@
 ## General Notes
 
 This deployment contains the latest assortment of work from Flexion. See the [stories](#feature-stories) below.
+
 ### Feature Stories
 
-- https://github.com/flexion/ef-cms/issues/10007
+- https://github.com/flexion/ef-cms/issues/10389
+- https://github.com/flexion/ef-cms/issues/10394
+- https://github.com/flexion/ef-cms/issues/10258
+- https://github.com/flexion/ef-cms/issues/10390
 
+
+### Bug Fixes
+- https://github.com/flexion/ef-cms/issues/10400
 
 ### Timeline
 
