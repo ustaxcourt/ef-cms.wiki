@@ -17,11 +17,11 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 (2024-06-21)
 
-- 16:51 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/5086)
+- 16:16 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/5086)
 
 (2024-06-22)
-- 23:xx - ran account-specific deploy  
-- 23:xx - Re-ran circle-ci [build](www.example.com)
+- 23:09 - Deploy docker container 4.2.0 to the production ECR
+- 23:xx - Merged the pull request [build](www.example.com)
 
 (2024-06-23
 
