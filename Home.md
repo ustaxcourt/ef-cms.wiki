@@ -119,4 +119,5 @@ In order to better document the actual process and history of releases, we are g
 * [Saturday, June 1st, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-06-01-(Saturday)-Deployment)
 * [Saturday, June 8th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-06-08-(Saturday)-Deployment)
 * [Saturday, June 15th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-06-15-(Saturday)-Deployment)
+* [Saturday, June 22th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-06-22-(Saturday)-Deployment)
 
