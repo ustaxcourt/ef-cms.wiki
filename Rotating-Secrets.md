@@ -34,7 +34,7 @@ NOTE: You will need to run [setup-test-users.ts](../../shared/admin-tools/user/s
 
 ```bash
 DEPLOYING_COLOR=<CURRENT_COLOR> npx ts-node --transpile-only ./scripts/user/setup-test-users.ts 
-npx ts-node --transpile-only ./scripts/user/setup-glued-judges.ts
+DESTINATION_TABLE=<SOURCE_TABLE> npx ts-node --transpile-only ./scripts/user/setup-glued-judges.ts
 ```
 
 ### Development Environment with Test Data
