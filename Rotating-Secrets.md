@@ -42,5 +42,5 @@ DESTINATION_TABLE=<SOURCE_TABLE> npx ts-node --transpile-only ./scripts/user/set
 If the environment is a development environment and uses the development password for the test users, use the `--development` flag when calling the rotate-environment script.
 
 ```bash
-npm run secrets:rotate-environment --development
+npm run secrets:rotate-environment --  --development
 ```
