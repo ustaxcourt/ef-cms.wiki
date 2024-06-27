@@ -30,7 +30,7 @@ npm run secrets:rotate-environment
 
 This updates the password in Cognito for the `USTC_ADMIN_USER`, and then it updates the Secrets value with that new `USTC_ADMIN_PASS` and `DEFAULT_ACCOUNT_PASS` so that subsequent deploys will make use of the new value.
 
-NOTE: You will need to run [setup-test-users.sh](../../shared/admin-tools/user/setup-test-users.sh) script to update the users or wait for the next deploy. You will also need to run the `setup-glued-judges.ts` script to update the passwords of the judge users.
+NOTE: You will need to run [setup-test-users.sh](../../shared/admin-tools/user/setup-test-users.ts) script to update the users or wait for the next deploy. You will also need to run the `setup-glued-judges.ts` script to update the passwords of the judge users.
 
 ```bash
 DEPLOYING_COLOR=<CURRENT_COLOR> npx ts-node --transpile-only ./scripts/user/setup-test-users.ts 
