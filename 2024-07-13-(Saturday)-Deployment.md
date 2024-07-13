@@ -1,0 +1,32 @@
+## General Notes
+
+This deployment contains the latest assortment of work from Flexion. See the [stories](#feature-stories) below.
+
+### Feature Stories
+- https://github.com/flexion/ef-cms/issues/10371
+- https://github.com/flexion/ef-cms/issues/10376
+
+### Bug Fixes
+- https://github.com/flexion/ef-cms/issues/10348
+- https://github.com/flexion/ef-cms/issues/10379
+
+### Timeline
+
+(2024-07-12)
+- xx:xx - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/5118)
+
+(2024-07-13)
+
+- 23:xx - Merged the pull request [build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8300/workflows/1eadb9ff-03eb-44f2-94f6-028c92ee7726)
+- 23:xx - Deploy step completes
+- 23:xx - first load tests fail
+
+
+
+(2024-06-30)
+
+- 00:xx - load tests re-run complete
+- 00:xx - smoketests-readonly complete
+- 00:xx - switch-colors green -> blue
+- 00:xx - cleanup complete
+
