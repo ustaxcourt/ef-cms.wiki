@@ -2,13 +2,13 @@
 
 This deployment contains the latest assortment of work from Flexion. See the [stories](#feature-stories) below.
 
-### Feature Stories
-- https://github.com/flexion/ef-cms/issues/10371
-- https://github.com/flexion/ef-cms/issues/10376
 
 ### Bug Fixes
-- https://github.com/flexion/ef-cms/issues/10348
-- https://github.com/flexion/ef-cms/issues/10379
+- https://github.com/flexion/ef-cms/issues/10422
+- https://github.com/flexion/ef-cms/issues/10420
+- https://github.com/flexion/ef-cms/issues/10398
+- https://github.com/flexion/ef-cms/issues/10346
+- https://github.com/flexion/ef-cms/issues/10407
 
 ### Timeline
 
@@ -23,10 +23,10 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 
 
-(2024-06-30)
+(2024-07-14)
 
 - 00:xx - load tests re-run complete
 - 00:xx - smoketests-readonly complete
-- 00:xx - switch-colors green -> blue
+- 00:xx - switch-colors blue -> green
 - 00:xx - cleanup complete
 
