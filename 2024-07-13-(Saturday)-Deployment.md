@@ -19,13 +19,12 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 11:30 - Deploy docker container 4.3.1 to the production ECR
 - 23:49 - Merged the pull request [build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8362/workflows/a0907127-cb56-498b-aafc-8a059d94c016)
 - 23:48 - Deploy step completes
-- 23:xx - first load tests fail
 
 
 
 (2024-07-14)
 
-- 00:xx - load tests re-run complete
+- 00:08 - load tests complete
 - 00:xx - smoketests-readonly complete
 - 00:xx - switch-colors blue -> green
 - 00:xx - cleanup complete
