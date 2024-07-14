@@ -25,7 +25,7 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 (2024-07-14)
 
 - 00:08 - load tests complete
-- 00:xx - smoketests-readonly complete
+- 00:11 - smoketests-readonly complete
 - 00:xx - switch-colors blue -> green
 - 00:xx - cleanup complete
 
