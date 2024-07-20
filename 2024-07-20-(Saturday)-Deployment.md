@@ -3,16 +3,15 @@
 This deployment contains the latest assortment of work from Flexion. See the [stories](#feature-stories) below.
 
 
-### Bug Fixes
-- https://github.com/flexion/ef-cms/issues/10422
-- https://github.com/flexion/ef-cms/issues/10420
-- https://github.com/flexion/ef-cms/issues/10398
-- https://github.com/flexion/ef-cms/issues/10346
-- https://github.com/flexion/ef-cms/issues/10407
+### Feature Stories
+- https://github.com/flexion/ef-cms/issues/10130
+- https://github.com/flexion/ef-cms/issues/10372
+- https://github.com/flexion/ef-cms/issues/10404
 
 ### Timeline
 
 (2024-07-xx)
+
 - xx:xx - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/5138)
 
 (2024-07-xx)
