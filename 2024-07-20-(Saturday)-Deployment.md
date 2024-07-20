@@ -10,18 +10,18 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 ### Timeline
 
-(2024-07-xx)
+(2024-07-18)
 
-- xx:xx - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/5138)
+- 15:46 - Created the [Pull Request](https://github.com/ustaxcourt/ef-cms/pull/5166)
+- 15:53 - Deploy docker container 4.3.2 to the production ECR
 
-(2024-07-xx)
-- xx:xx - Deploy docker container 4.3.1 to the production ECR
+(2024-07-20)
+
 - 23:xx - Merged the pull request [build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8362/workflows/a0907127-cb56-498b-aafc-8a059d94c016)
 - 23:xx - Deploy step completes
 
 
-
-(2024-07-14)
+(2024-07-21)
 
 - 00:xx - load tests complete
 - 00:xx - smoketests-readonly complete
