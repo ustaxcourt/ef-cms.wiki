@@ -17,7 +17,7 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 
 (2024-07-20)
 
-- 23:xx - Merged the pull request [build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8362/workflows/a0907127-cb56-498b-aafc-8a059d94c016)
+- 23:41 - Merged the pull request [build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8362/workflows/a0907127-cb56-498b-aafc-8a059d94c016)
 - 23:xx - Deploy step completes
 
 
