@@ -30,10 +30,10 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 23:30 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8639/workflows/028aa85e-4862-4b40-8024-a093b4e27538)
 - 23:37 - Deploy step completes
 - 23:47 - Load tests pass
-- 23:xx - Read-only smoketests pass
-- 23:xx - Wait for color switch step reached
-- 23:xx - Wait for color switch step manually approved
+- 23:51 - Read-only smoketests pass
+- 23:53 - Wait for color switch step reached
+- 23:56 - Wait for color switch step manually approved
 
 (2024-08-25)
 
-- 00:xx - Switched colors
+- 00:00 - Switched colors
