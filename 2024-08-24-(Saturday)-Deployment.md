@@ -4,11 +4,16 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 ### Feature Stories
 
-- https://github.com/flexion/ef-cms/issues/5512
+
 
 ### Bug Fixes
 
-- https://github.com/flexion/ef-cms/issues/10323
+- https://github.com/flexion/ef-cms/issues/10349
+- https://github.com/flexion/ef-cms/issues/10353
+- https://github.com/flexion/ef-cms/issues/10366
+- https://github.com/flexion/ef-cms/issues/10459
+- https://github.com/flexion/ef-cms/issues/10463
+- https://github.com/flexion/ef-cms/issues/10464
 
 ### Observations
 
@@ -22,7 +27,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 (2024-08-24)
 
-- 23:xx - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8590/workflows/bcb9473d-01fc-4d75-98fa-c8b3f56bf858)
+- 23:xx - Merged the PR [CircleCI Build](https://app.circleci.com)
 - 23:xx - Deploy step completes
 - 23:xx - Load tests pass
 - 23:xx - Read-only smoketests pass
