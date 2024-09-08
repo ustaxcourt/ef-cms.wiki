@@ -34,7 +34,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 23:30 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8744/workflows/e58742f4-a0e9-4173-9a0b-19158cfda37e)
 - 23:38 - Deploy step completes
 - 23:40 - Updated IRS Cognito user pool accounts per PR manual steps
-- 23:xx - Load tests pass
+- 23:47 - Load tests pass
 - 23:xx - Read-only smoketests pass
 - 23:xx - Wait for color switch step reached
 - 23:xx - Wait for color switch step manually approved
