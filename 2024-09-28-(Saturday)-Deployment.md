@@ -23,6 +23,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 15:51 - Docker container version `4.3.11` built and published to the production ECR
 
 (2024-09-28)
+
 - 23:13 - Updated [Case Management FAQ page](https://ustaxcourt.gov/dawson_faqs_case_management.html#FileUpload) 
 - 23:30 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8886/workflows/d66393ad-e6ff-49d1-bd5b-688af995bcc7)
 - 23:37 - Deploy step completes
@@ -30,7 +31,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 23:52 - Read-only smoketests pass
 - 23:54 - Wait for color switch step reached
 - 23:57 - Wait for color switch step manually approved
-- 23:xx - Switched colors
 
 (2024-09-29)
-- 24:xx
+
+- 00:01 - Switched colors
