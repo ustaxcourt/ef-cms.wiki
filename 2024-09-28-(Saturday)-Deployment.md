@@ -29,7 +29,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 23:48 - Load tests pass
 - 23:52 - Read-only smoketests pass
 - 23:54 - Wait for color switch step reached
-- 23:xx - Wait for color switch step manually approved
+- 23:57 - Wait for color switch step manually approved
 - 23:xx - Switched colors
 
 (2024-09-29)
