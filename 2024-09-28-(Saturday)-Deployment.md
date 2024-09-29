@@ -26,7 +26,7 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 23:13 - Updated [Case Management FAQ page](https://ustaxcourt.gov/dawson_faqs_case_management.html#FileUpload) 
 - 23:30 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/8886/workflows/d66393ad-e6ff-49d1-bd5b-688af995bcc7)
 - 23:37 - Deploy step completes
-- 23:xx - Load tests pass
+- 23:48 - Load tests pass
 - 23:xx - Read-only smoketests pass
 - 23:xx - Wait for color switch step reached
 - 23:xx - Wait for color switch step manually approved
