@@ -10,10 +10,11 @@ We are implementing a policy of [rotating secrets every quarter](https://github.
 
 In order to better document the actual process and history of releases, we are going to be creating a new page for each deployment. For now each will include a timeline of events from start to finish and include any observations or improvements. Each documented deployment will be shared with the entire team after each deployment via Slack once it's complete. 
 
-
-* [Saturday, September 21st 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-09-21-(Saturday)-Deployment)
-* [Saturday, September 14th 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-09-14-(Saturday)-Deployment)
-* [Saturday, September 7th 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-09-07-(Saturday)-Deployment)
+* [Saturday, October 5th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-10-05-(Saturday)-Deployment)
+* [Saturday, September 28th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-09-28-(Saturday)-Deployment)
+* [Saturday, September 21st, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-09-21-(Saturday)-Deployment)
+* [Saturday, September 14th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-09-14-(Saturday)-Deployment)
+* [Saturday, September 7th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-09-07-(Saturday)-Deployment)
 * [Saturday, August 24th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-08-24-(Saturday)-Deployment) 
 * [Saturday, August 17th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-08-17-(Saturday)-Deployment)
 * [Saturday, August 10th, 2024](https://github.com/ustaxcourt/ef-cms/wiki/2024-08-10-(Saturday)-Deployment)
@@ -131,5 +132,3 @@ In order to better document the actual process and history of releases, we are g
 * [Saturday, August 28th, 2021](https://github.com/ustaxcourt/ef-cms/wiki/2021-08-28-(Saturday)-Deployment)
 * [Saturday, August 21st, 2021](https://github.com/ustaxcourt/ef-cms/wiki/2021-08-21-(Saturday)-Deployment)
 * [Saturday, August 14th, 2021](https://github.com/ustaxcourt/ef-cms/wiki/2021-08-14-(Saturday)-Deployment)
-
-
