@@ -42,3 +42,12 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 - 17:07 - Read-only smoketests pass
 - 17:09 - Wait for color switch step reached
 - 19:52 - Manually verified that the source/destination counts match
+
+(2024-11-02)
+
+- 23:55 - Manually verified that the source/destination counts match
+- 23:58 - Wait for color switch step manually approved
+
+(2024-11-03)
+
+- 00:02 - Switched colors
