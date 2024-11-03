@@ -51,3 +51,6 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 (2024-11-03)
 
 - 00:02 - Switched colors
+- 00:19 - Cleanup step completes
+- 00:37 - Begin script to remove message records from Dynamo
+- 01:19 - Message cleanup completes
