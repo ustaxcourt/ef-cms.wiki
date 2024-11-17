@@ -29,4 +29,4 @@ This deployment contains the latest assortment of work from Flexion. See the [st
 - 00:10 - Load tests pass
 - 00:14 - Read-only smoketests pass
 - 00:16 - Wait for color switch step reached and manually approved
-- 00:18 - Switched colors
+- 00:20 - Switched colors
