@@ -16,8 +16,9 @@ This deployment contains a critical bug fix from Flexion. See below.
 - 14:17 - Load tests pass
 - 14:20 - Read-only smoketests pass
 - 14:23 - Wait for color switch step reached
-- 23:57 - Wait for color switch step manually approved
 
 (2024-12-04)
 
-- 00:01 - Switched colors
+- 00:05 - Wait for color switch step manually approved
+- 00:08 - Switched colors
+- 00:12 - Hotfix validated
