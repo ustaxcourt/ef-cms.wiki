@@ -44,4 +44,4 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 - 00:00 - Wait for color switch step approved
 - 00:05 - Switched colors
-- 00:2X - Cleanup step completes
+- 00:21 - Cleanup step completes
