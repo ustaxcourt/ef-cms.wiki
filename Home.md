@@ -10,6 +10,7 @@ We are implementing a policy of [rotating secrets every quarter](https://github.
 
 In order to better document the actual process and history of releases, we are going to be creating a new page for each deployment. For now each will include a timeline of events from start to finish and include any observations or improvements. Each documented deployment will be shared with the entire team after each deployment via Slack once it's complete. 
 
+* [Saturday, March 8th, 2025](https://github.com/ustaxcourt/ef-cms/wiki/2025-03-08-(Saturday)-Deployment)
 * [Monday, Febuary 3rd, 2025](https://github.com/ustaxcourt/ef-cms/wiki/2025-02-03-(Monday)-Deployment)
 * [Saturday, Febuary 1st, 2025](https://github.com/ustaxcourt/ef-cms/wiki/2025-02-01-(Saturday)-Deployment)
 * [Saturday, January 4th, 2025](https://github.com/ustaxcourt/ef-cms/wiki/2025-01-04-(Saturday)-Deployment)
