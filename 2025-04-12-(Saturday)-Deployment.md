@@ -23,15 +23,15 @@ This deployment contains the latest assortment of work from Flexion. See the [bu
 
 (2025-04-12)
 
-- 23:xx - Merged the PR [CircleCI Build](https://app.circleci.com/#)
-- 23:xx - Deploy step completes
-- 23:xx - Reindexing starts
-- 23:xx - Reindexing completes
-- 23:xx - Load tests pass
-- 23:xx - Read-only smoketests pass
-- 23:xx - Wait for color switch step reached
-- 23:xx - Wait for color switch step manually approved
+- 23:07 - Merged the PR [CircleCI Build](https://app.circleci.com/#)
+- 23:17 - Deploy step completes
+- 23:20 - Reindexing starts
+- 23:23 - Reindexing completes
+- 23:30 - Load tests pass
+- 23:34 - Read-only smoketests pass
+- 23:37 - Wait for color switch step reached
+- 23:58 - Wait for color switch step manually approved
 
 (2025-04-13)
 
-- 00:xx - Switched colors
+- 00:02 - Switched colors
