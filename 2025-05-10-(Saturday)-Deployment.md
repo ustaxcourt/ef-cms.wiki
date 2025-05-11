@@ -1,6 +1,6 @@
 ## General Notes
 
-This deployment contains a bugfix from Flexion. See the [bug fix](#bugfixes) below.
+This deployment contains a bugfix from Flexion. See below.
 
 ### Bug Fixes
 
