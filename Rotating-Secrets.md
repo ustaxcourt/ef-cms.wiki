@@ -25,7 +25,7 @@ Additionally, each environment has a number of test users that are created to he
 To help automate that process, we the following script rotates these secrets:
 
 ```bash
-npm run secrets:rotate-environment
+CI=false npm run secrets:rotate-environment
 ```
 
 This updates the password in Cognito for the `USTC_ADMIN_USER`, and then it updates the Secrets value with that new `USTC_ADMIN_PASS` and `DEFAULT_ACCOUNT_PASS` so that subsequent deploys will make use of the new value.
@@ -33,8 +33,8 @@ This updates the password in Cognito for the `USTC_ADMIN_USER`, and then it upda
 NOTE: You will need to run [setup-test-users.ts](../../shared/admin-tools/user/setup-test-users.ts) script to update the users or wait for the next deploy. You will also need to run the `setup-glued-judges.ts` script to update the passwords of the judge users.
 
 ```bash
-DEPLOYING_COLOR=<CURRENT_COLOR> npx ts-node --transpile-only ./scripts/user/setup-test-users.ts 
-DESTINATION_TABLE=<SOURCE_TABLE> npx ts-node --transpile-only ./scripts/user/setup-glued-judges.ts
+DEPLOYING_COLOR="$CURRENT_COLOR" DESTINATION_TABLE="$SOURCE_TABLE" ./scripts/user/setup-test-users.ts 
+DEPLOYING_COLOR="$CURRENT_COLOR" DESTINATION_TABLE="$SOURCE_TABLE" ./scripts/user/setup-glued-judges.ts
 ```
 
 ### Development Environment with Test Data
