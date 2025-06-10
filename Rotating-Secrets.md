@@ -32,7 +32,7 @@ Be sure to run the environment switcher after rotating the secrets to retrieve t
 
 ### Production
 
-The production environment has a single test user: `petitionsclerk1@example.com`, for the execution of load tests. After rotating passwords in production, you'll want to be sure to reset that user's password in cognito:
+The production environment has a single test user: `petitionsclerk1@example.com`, for the execution of load tests. After rotating passwords in production, you'll need to set that user's password in cognito:
 
 ```bash
 aws cognito-idp admin-set-user-password \
