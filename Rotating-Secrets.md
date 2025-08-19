@@ -4,7 +4,7 @@ In order to maintain the security of any environment that contains production li
 
 ### Circle CI Users
 
-The **CircleCI** user is an IAM user that needs to be rotated in both the Production and Staging AWS Accounts. To help simplify this process, we have made a script that deletes old access keys and outputs new keys to enter into the CircleCI interface.
+The **CircleCI** user is an IAM user that needs to be rotated in all DAWSON AWS Accounts. To help simplify this process, we have made a script that deletes old access keys and outputs new keys to enter into the CircleCI interface. Run the following steps in every DAWSON AWS environment:
 
 1. Run the following script:
 
