@@ -43,4 +43,4 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 - 01:44 - Wait for color switch step reached and manually approved
 - 01:46 - Switched colors
 - 01:50 - Disabled maintenance mode
-- 01:54 - Manually executed 
+- 01:54 - Manually executed read-only smoketests
