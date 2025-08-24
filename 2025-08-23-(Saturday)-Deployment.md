@@ -38,7 +38,7 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 - 01:16 - Script to update users' account status in postgres begins
 - 01:22 - Finished updating users' account status
 - 01:24 - Created `ustczendesk` user in cognito
-- 01:42 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/12768/workflows/a1932d90-a52c-4546-9587-a55fab119312)
+- 01:24 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/12768/workflows/a1932d90-a52c-4546-9587-a55fab119312)
 - 01:32 - Deploy step completes
 - 01:44 - Wait for color switch step reached and manually approved
 - 01:46 - Switched colors
