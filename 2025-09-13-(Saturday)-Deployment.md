@@ -33,4 +33,4 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 - 00:05 - Load tests pass
 - 00:06 - Read-only smoketests pass
 - 00:08 - Wait for color switch step reached and manually approved
-- 00:10 - Switched colors
+- 00:09 - Switched colors
