@@ -25,7 +25,7 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 (2026-01-24)
 
 - 15:54 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/9674)
-- 16:23 - Docker container `4.3.62` deployed to the production ECR
+- 16:23 - Docker container `4.3.63` deployed to the production ECR
 - 23:xx - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/17888/workflows/f299c002-64cd-443a-bde3-83f157822cd4)
 - 23:xx - Account-specific terraform deployment completes
 - 23:xx - Deploy step completes
