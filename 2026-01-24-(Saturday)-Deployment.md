@@ -26,14 +26,13 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 
 - 15:54 - Created [the Pull Request](https://github.com/ustaxcourt/ef-cms/pull/9674)
 - 16:23 - Docker container `4.3.63` deployed to the production ECR
-- 23:xx - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/17888/workflows/f299c002-64cd-443a-bde3-83f157822cd4)
-- 23:xx - Account-specific terraform deployment completes
-- 23:xx - Deploy step completes
-- 23:xx - Load tests pass
-- 23:xx - Read-only smoketests pass
-- 23:xx - Wait for color switch step reached
-- 23:xx - Wait for color switch step manually approved
+- 23:41 - Merged the PR [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/18483/workflows/6c5548e5-fba4-4b10-8bd1-0f6da1bb35ad)
+- 23:48 - Deploy step completes
+- 23:53 - Load tests pass
+- 23:53 - Read-only smoketests pass
+- 23:55 - Wait for color switch step reached
+- 23:59 - Wait for color switch step manually approved
 
 (2026-01-25)
 
-- 00:xx - Switched colors
+- 00:01 - Switched colors
