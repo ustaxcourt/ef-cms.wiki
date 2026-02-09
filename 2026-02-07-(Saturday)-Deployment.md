@@ -27,6 +27,6 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 - 23:54 - Wait for color switch step reached
 - 23:59 - Wait for color switch step manually approved
 
-(2026-01-25)
+(2026-02-08)
 
 - 00:01 - Switched colors
