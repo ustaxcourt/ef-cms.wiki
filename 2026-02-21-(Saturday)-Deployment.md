@@ -21,7 +21,7 @@ This release consists of two tandem deployments. It contains the latest assortme
 
 - 17:01 - Created the [Pull Request for the first deployment](https://github.com/ustaxcourt/ef-cms/pull/9759)
 
-(2026-02-20)
+(2026-02-21)
 
 - 23:35 - Deployed docker image `4.3.67` to the production ECR
 - 23:35 - Merged the first deployment's PR - [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/19365/workflows/22fb60c7-4210-4bb6-b1c2-814edc058557)
@@ -32,7 +32,7 @@ This release consists of two tandem deployments. It contains the latest assortme
 - 23:50 - First deployment's load tests pass
 - 23:52 - First deployment's wait for color switch step reached
 
-(2026-02-21)
+(2026-02-22)
 
 - 00:01 - First deployment switched colors
 - 00:08 - Merged the second deployment's PR - [CircleCI Build](https://app.circleci.com/pipelines/github/ustaxcourt/ef-cms/19372/workflows/1bd6f403-0e37-4466-9445-1b69adb312bc)
