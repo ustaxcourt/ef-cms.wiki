@@ -48,9 +48,8 @@ aws cognito-idp admin-set-user-password \
 
 ### Development Environment with Production-like Data
 
-In development environments with production-like data, after running the rotation script above you will need to run the `setup-test-users.ts` script to update the test users, and the `setup-glued-judges.ts` script to update the judge users.
+In development environments with production-like data, after running the rotation script above you will need to run the `reset-passwords.ts` script to update users' passwords.
 
 ```bash
-DEPLOYING_COLOR="$CURRENT_COLOR" DESTINATION_TABLE="$SOURCE_TABLE" ./scripts/user/setup-test-users.ts 
-DEPLOYING_COLOR="$CURRENT_COLOR" DESTINATION_TABLE="$SOURCE_TABLE" ./scripts/user/setup-glued-judges.ts
+./scripts/user/reset-passwords.ts
 ```
