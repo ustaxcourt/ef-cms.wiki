@@ -1,8 +1,12 @@
-In order to maintain the security of any environment that contains production like data, we are enforcing a credential rotation every quarter. We will rotate the account passwords for any of the test users in any of the environments that contain production-like data. 
+In order to maintain the security of deployed DAWSON environments, we are enforcing a credential rotation every quarter.
 
-## Account Level Users
+## All Environments
 
-### Circle CI Users
+These steps should be performed in every deployed DAWSON environment.
+
+### Account Level Users
+
+#### CircleCI User
 
 The **CircleCI** user is an IAM user that needs to be rotated in all DAWSON AWS Accounts. To help simplify this process, we have made a script that deletes old access keys and outputs new keys to enter into the CircleCI interface. Run the following steps in every DAWSON AWS environment:
 
@@ -14,9 +18,7 @@ The **CircleCI** user is an IAM user that needs to be rotated in all DAWSON AWS 
 
 2. The script outputs new keys to copy and paste into the CircleCI web interface.
 
-## Environment Users
-
-### All Environments
+### Environment Users
 
 Every environment will have a `USTC_ADMIN_USER` and `USTC_ADMIN_PASS` associated with it that is used to create users and perform admin-level operations. These passwords are stored in AWS Secrets Manager.
 
@@ -28,7 +30,9 @@ CI=false npm run secrets:rotate-environment
 
 This updates the password in Cognito for the `USTC_ADMIN_USER`, and then it updates the Secrets value with that new `USTC_ADMIN_PASS` so that subsequent deploys will make use of the new credentials. For environments with production-like data, it also generates a new `DEFAULT_ACCOUNT_PASS` and updates that Secrets value as well.
 
-Be sure to run the environment switcher after rotating the secrets to retrieve the new values.
+Be sure to run the environment switcher again after rotating the secrets to retrieve the new values.
+
+## Additional Steps for Prod and Prod-Like Environments
 
 ### Production
 
