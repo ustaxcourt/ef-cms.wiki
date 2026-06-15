@@ -9,12 +9,12 @@
 
   ### Observations
 
-  (No content provided)
 
   ### Timeline
 
   **(2026-04-18)**
-  - 23:07 - Created the Pull Request
+
+  - 23:07 - Created the [Pull Request](https://github.com/ustaxcourt/ef-cms/pull/9924)
   - 23:33 - Merged the PR CircleCI Build
   - 23:35 - Deploy step begins
   - 23:42 - Deploy step completes
@@ -31,6 +31,7 @@
   - 23:50 - Wait for color switch step reached and manually approved
 
   **(2026-04-19)**
+
   - 00:00 - Switch colors begins
   - 00:02 - Switched colors
   - 00:02 - Cleanup begins
