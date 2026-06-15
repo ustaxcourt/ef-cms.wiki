@@ -17,7 +17,7 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 
 (2026-06-13)
 
-- 18:41 - Created the Pull Request
+- 18:41 - Created the [Pull Request](https://github.com/ustaxcourt/ef-cms/pull/10162)
 - 18:46 - Deployed the `4.3.82` docker container to the production ECR
 
 (2026-06-14)
