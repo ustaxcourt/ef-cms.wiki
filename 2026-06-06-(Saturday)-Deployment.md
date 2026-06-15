@@ -1,11 +1,14 @@
 ## General Notes
+
 This deployment contains the latest assortment of work from Flexion and Gunnison. See the [bug fixes](#bug-fixes) and [stories](#feature-stories) below.
 
 ### Feature Stories
+
 - https://github.com/ustaxcourt/ef-cms/issues/10029
 - https://github.com/ustaxcourt/ef-cms/issues/8477
 
 ### Bug Fixes
+
 - https://github.com/ustaxcourt/ef-cms/issues/10089
 - https://github.com/ustaxcourt/ef-cms/issues/10098
 - https://github.com/ustaxcourt/ef-cms/issues/9913
@@ -18,7 +21,7 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 
 (2026-06-05)
 
-- 13:57 - Created the Pull Request
+- 13:57 - Created the [Pull Request](https://github.com/ustaxcourt/ef-cms/pull/10131)
 - 16:23 - Deployed the Docker container to the production ECR
 
 (2026-06-06)
