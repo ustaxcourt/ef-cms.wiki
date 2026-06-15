@@ -22,7 +22,7 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 
 (2026-05-29)
 
-- 23:58 - Created the Pull Request
+- 23:58 - Created the [Pull Request](https://github.com/ustaxcourt/ef-cms/pull/10093)
 
 (2026-05-31)
 
