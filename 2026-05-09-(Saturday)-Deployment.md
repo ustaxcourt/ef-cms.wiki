@@ -17,7 +17,7 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 
 (2026-05-09)
 
-- 22:53 - Created the Pull Request
+- 22:53 - Created the [Pull Request](https://github.com/ustaxcourt/ef-cms/pull/10019)
 - 23:35 - Merged the PR [CircleCI Build](https://circleci.com/gh/ustaxcourt/ef-cms/95972)
 - 23:41 - Deploy step completes
 - 23:46 - Read-only smoketests pass
