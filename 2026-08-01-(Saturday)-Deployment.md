@@ -1,4 +1,5 @@
 ## General Notes
+
 This deployment contains the latest assortment of work from Flexion and Gunnison. See the [bug fixes](#bug-fixes) and [stories](#feature-stories) below.
 
 ### Feature Stories
@@ -29,6 +30,7 @@ This deployment contains the latest assortment of work from Flexion and Gunnison
 - 00:21 - Load tests pass
 - 00:21 - Read-only smoketests pass
 - 00:50 - Entity validation completes
-- 01:00 - Wait for color switch step reached and manually approved
+- 00:52 - Wait for color switch step reached
+- 01:00 - Wait for color switch step approved
 - 01:04 - Switched colors
 - 01:05 - Cleanup step completes
