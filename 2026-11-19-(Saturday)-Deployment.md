@@ -23,4 +23,7 @@ This deployment contains the latest assortment of work from Gunnison. See the [b
 
 - 00:04 - Switched colors
 - 00:05 - Cleanup step completes
-- 00:22 - Manually verified the fix; this particular vulnerability is no longer exploitable
+- 00:22 - Manually verified the fix; this particular vulnerability is no longer exploitable:
+   ```
+   Error: Maximum of 1 authorization token exceeded
+   ```
