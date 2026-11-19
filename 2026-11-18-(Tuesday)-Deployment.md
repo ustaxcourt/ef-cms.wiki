@@ -17,7 +17,8 @@ This deployment contains the latest assortment of work from Gunnison. See the [b
 - 23:26 - Deploy step completes
 - 23:32 - Load tests pass
 - 23:32 - Read-only smoketests pass
-- 23:58 - Wait for color switch step reached and manually approved
+- 23:34 - Wait for color switch step reached
+- 23:58 - Wait for color switch manually approved
 
 (2026-11-19)
 
